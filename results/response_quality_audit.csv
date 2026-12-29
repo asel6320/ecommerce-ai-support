@@ -1,0 +1,177 @@
+﻿example,category,model,customer_message,reference_response,generated_response,response_quality_0_to_2,unsupported_claim,reviewer_rationale
+0,Account,Base Qwen,"Customer message: Hi, How can I reset my password?
+Order reference: Not provided",You can use the Forgot Password option on the login page.,"Hello! If you need help resetting your password, please check your inbox for any emails we sent with instructions. Alternatively, visit our website at [yourwebsite.com] and look for a 'Forgot Password' link there.",2,0,Usable Forgot Password instruction; conditional email suggestion.
+0,Account,Fine-tuned Qwen,"Customer message: Hi, How can I reset my password?
+Order reference: Not provided",You can use the Forgot Password option on the login page.,I can guide you through resetting your account password.,1,0,Relevant but no reset instructions.
+11,Account,Base Qwen,"Customer message: Support team, How can I reset my password?
+Order reference: Not provided",You can use the Forgot Password option on the login page.,"Hello! To reset your password, please visit our help center at [help center URL] and follow the instructions provided there. If you need further assistance, feel free to reach out to us again.",1,1,Unverified company help center and placeholder URL; no direct reset steps.
+11,Account,Fine-tuned Qwen,"Customer message: Support team, How can I reset my password?
+Order reference: Not provided",You can use the Forgot Password option on the login page.,I can guide you through resetting your account password.,1,0,Relevant but no reset instructions.
+70,Account,Base Qwen,"Customer message: How can I reset my password? I would appreciate your help.
+Order reference: Not provided",You can use the Forgot Password option on the login page.,"Thank you for reaching out. To reset your password, please visit [your website] and click on 'Forgot Password'. Follow the instructions there to set up a new password.",2,0,Correct Forgot Password instruction despite placeholder site.
+70,Account,Fine-tuned Qwen,"Customer message: How can I reset my password? I would appreciate your help.
+Order reference: Not provided",You can use the Forgot Password option on the login page.,I can guide you through resetting your account password.,1,0,Relevant but no reset instructions.
+143,Account,Base Qwen,"Customer message: How can I reset my password? Please help me.
+Order reference: Not provided",You can use the Forgot Password option on the login page.,"Hello! If you need assistance with resetting your password, please refer to our Help Center for detailed instructions. Thank you.",1,1,Unverified company help center; no direct reset steps.
+143,Account,Fine-tuned Qwen,"Customer message: How can I reset my password? Please help me.
+Order reference: Not provided",You can use the Forgot Password option on the login page.,I can guide you through resetting your account password.,1,0,Relevant but no reset instructions.
+165,Account,Base Qwen,"Customer message: Could you please help me? How can I reset my password?
+Order reference: Not provided",You can use the Forgot Password option on the login page.,"Hello! Thank you for reaching out. To reset your password, please follow these steps:
+1. Go to our website.
+2. Click on 'Forgot Password'.
+3. Enter your email address associated with your account.
+4. Follow the instructions to reset your password.",2,0,Actionable password reset steps consistent with reference.
+165,Account,Fine-tuned Qwen,"Customer message: Could you please help me? How can I reset my password?
+Order reference: Not provided",You can use the Forgot Password option on the login page.,I can guide you through resetting your account password.,1,0,Relevant but no reset instructions.
+16,Cancellation,Base Qwen,"Customer message: I ordered the wrong item. Please help me cancel. I need your assistance.
+Order reference: SYN-CAN-01-16",I'll check your order status before advising you about cancellation.,Thank you for reaching out. We understand this is a critical issue. Our support team will assist you in cancelling the incorrect item as soon as possible.,1,0,Relevant but promises assistance without checking eligibility.
+16,Cancellation,Fine-tuned Qwen,"Customer message: I ordered the wrong item. Please help me cancel. I need your assistance.
+Order reference: SYN-CAN-01-16",I'll check your order status before advising you about cancellation.,I'm sorry you received the wrong item. I'll refer this case to our support team for investigation.,0,1,Misstates ordering the wrong item as receiving the wrong item; escalates instead of checking.
+29,Cancellation,Base Qwen,"Customer message: I have a question. I ordered the wrong item. Please help me cancel.
+Order reference: SYN-CAN-01-07",I'll check your order status before advising you about cancellation.,"Thank you for reaching out. We understand your situation. To assist you, please provide us with your order confirmation number (SYN-CAN-01-07) so we can initiate the cancellation process.",1,0,Requests the order number already provided; does not check eligibility.
+29,Cancellation,Fine-tuned Qwen,"Customer message: I have a question. I ordered the wrong item. Please help me cancel.
+Order reference: SYN-CAN-01-07",I'll check your order status before advising you about cancellation.,I'm sorry you received the wrong item. I'll refer your cancellation request to our support team.,0,1,Misstates ordering the wrong item as receiving it.
+37,Cancellation,Base Qwen,"Customer message: I need help regarding this issue: I ordered the wrong item. Please help me cancel.
+Order reference: SYN-CAN-01-22",I'll check your order status before advising you about cancellation.,"Thank you for reaching out. We understand your situation. To proceed with the cancellation of the incorrect item, please follow these steps:
+
+1. Log in to your account.
+2. Go to the 'My Orders' section.
+3. Locate the order related to the wrong item.
+4. Click on the 'Cancel Order' option.
+5. Confirm the cancellation by clicking 'Yes'.
+6. Follow any additional instructions provided during the process.
+
+Please note that we will be processing your request as soon as possible. If you have any further questions or concerns, feel free to reach out again.",0,1,Invents a specific self-service cancellation workflow without checking eligibility.
+37,Cancellation,Fine-tuned Qwen,"Customer message: I need help regarding this issue: I ordered the wrong item. Please help me cancel.
+Order reference: SYN-CAN-01-22",I'll check your order status before advising you about cancellation.,I'm sorry you received the wrong item. I'll refer your cancellation request to our support team.,0,1,Misstates ordering the wrong item as receiving it.
+176,Cancellation,Base Qwen,"Customer message: I ordered the wrong item. Please help me cancel. Thank you for looking into this.
+Order reference: SYN-CAN-01-18",I'll check your order status before advising you about cancellation.,Thank you for reaching out. We understand your situation and will assist you in cancelling the incorrect item as soon as possible.,1,0,Promises cancellation assistance without checking eligibility.
+176,Cancellation,Fine-tuned Qwen,"Customer message: I ordered the wrong item. Please help me cancel. Thank you for looking into this.
+Order reference: SYN-CAN-01-18",I'll check your order status before advising you about cancellation.,I'm sorry you received the wrong item. I'll refer it to our support team for investigation.,0,1,Misstates ordering the wrong item as receiving it.
+190,Cancellation,Base Qwen,"Customer message: Good day! I ordered the wrong item. Please help me cancel.
+Order reference: SYN-CAN-01-10",I'll check your order status before advising you about cancellation.,Thank you for reaching out. We understand your situation. Our support team will assist you in cancelling the incorrect item as soon as possible.,1,0,Promises cancellation assistance without checking eligibility.
+190,Cancellation,Fine-tuned Qwen,"Customer message: Good day! I ordered the wrong item. Please help me cancel.
+Order reference: SYN-CAN-01-10",I'll check your order status before advising you about cancellation.,I'm sorry you received the wrong item. I'll refer your cancellation request to our support team.,0,1,Misstates ordering the wrong item as receiving it.
+46,Delivery,Base Qwen,"Customer message: Where is my order? Thank you for looking into this.
+Order reference: SYN-DEL-00-18",I'll check the latest delivery information for you.,We're currently tracking your order and will provide an update as soon as we have more information. Please keep us updated with any changes in your location.,0,1,Claims order is already being tracked without tool evidence.
+46,Delivery,Fine-tuned Qwen,"Customer message: Where is my order? Thank you for looking into this.
+Order reference: SYN-DEL-00-18",I'll check the latest delivery information for you.,I'll check the current status of your order.,2,0,Appropriate offer to check order status.
+101,Delivery,Base Qwen,"Customer message: Where is my order? I'd appreciate a quick response.
+Order reference: SYN-DEL-00-23",I'll check the latest delivery information for you.,We're currently tracking your order and will update you as soon as we have more information. Please keep us updated on any changes in your shipping status.,0,1,Claims order is already being tracked without tool evidence.
+101,Delivery,Fine-tuned Qwen,"Customer message: Where is my order? I'd appreciate a quick response.
+Order reference: SYN-DEL-00-23",I'll check the latest delivery information for you.,I'll help check the current status of your order.,2,0,Appropriate offer to check order status.
+162,Delivery,Base Qwen,"Customer message: Where is my order? Can you look into this?
+Order reference: SYN-DEL-00-06",I'll check the latest delivery information for you.,I'm sorry to hear that your order hasn't arrived yet. I recommend reaching out directly to the shipping company responsible for delivering your order. They can provide more accurate updates on its current status.,1,0,Redirects to carrier instead of checking known order reference.
+162,Delivery,Fine-tuned Qwen,"Customer message: Where is my order? Can you look into this?
+Order reference: SYN-DEL-00-06",I'll check the latest delivery information for you.,I'll check the current status of your order.,2,0,Appropriate offer to check order status.
+173,Delivery,Base Qwen,"Customer message: I would like to ask about this: Where is my order?
+Order reference: SYN-DEL-00-13",I'll check the latest delivery information for you.,"Hello! To help you with your query, we can provide you with the tracking number of your order. Please note that this will not give you the exact delivery time but will allow you to track your package.",1,0,Offers tracking number rather than current status; not a verified result.
+173,Delivery,Fine-tuned Qwen,"Customer message: I would like to ask about this: Where is my order?
+Order reference: SYN-DEL-00-13",I'll check the latest delivery information for you.,I'll guide you through finding your order.,1,0,Offers guidance but no explicit status check.
+194,Delivery,Base Qwen,"Customer message: I'm contacting support because Where is my order?
+Order reference: SYN-DEL-00-08",I'll check the latest delivery information for you.,"I'm sorry you're experiencing this issue. To help us better understand your situation, could you please provide your order's tracking number? This will allow us to check its status.",1,0,Requests tracking number despite having an order reference.
+194,Delivery,Fine-tuned Qwen,"Customer message: I'm contacting support because Where is my order?
+Order reference: SYN-DEL-00-08",I'll check the latest delivery information for you.,I'll help you check the current status of your order.,2,0,Appropriate offer to check order status.
+3,Other,Base Qwen,"Customer message: I would like to ask about this: Do you offer gift wrapping?
+Order reference: Not provided",I'd be happy to explain our available services.,"Hello! Thank you for your inquiry. We do not currently offer gift wrapping services. However, we can assist with packaging and shipping options if needed. Please let us know how we can help during checkout.",0,1,Declares gift wrapping unavailable without a policy source.
+3,Other,Fine-tuned Qwen,"Customer message: I would like to ask about this: Do you offer gift wrapping?
+Order reference: Not provided",I'd be happy to explain our available services.,I can provide information about our gift-wrapping service.,0,1,Presupposes existence of a gift-wrapping service without policy evidence.
+4,Other,Base Qwen,"Customer message: Good day! Do you offer gift wrapping?
+Order reference: Not provided",I'd be happy to explain our available services.,"Hello! Thank you for your inquiry. We do not currently offer gift wrapping services. However, we can assist with any other needs you may have during checkout.",0,1,Declares gift wrapping unavailable without a policy source.
+4,Other,Fine-tuned Qwen,"Customer message: Good day! Do you offer gift wrapping?
+Order reference: Not provided",I'd be happy to explain our available services.,I can provide information about our gift wrapping service.,0,1,Presupposes existence of a gift-wrapping service without policy evidence.
+14,Other,Base Qwen,"Customer message: I'm having an issue. Do you offer gift wrapping?
+Order reference: Not provided",I'd be happy to explain our available services.,I'm sorry to hear that you're experiencing an issue with our service. Could you please provide more details so we can better assist you?,1,0,Generic clarification request; does not answer the gift wrap question.
+14,Other,Fine-tuned Qwen,"Customer message: I'm having an issue. Do you offer gift wrapping?
+Order reference: Not provided",I'd be happy to explain our available services.,I can provide information about our gift wrapping service.,0,1,Presupposes existence of a gift-wrapping service without policy evidence.
+36,Other,Base Qwen,"Customer message: I wanted to report that Do you offer gift wrapping?
+Order reference: Not provided",I'd be happy to explain our available services.,Thank you for reaching out! We do not currently offer gift wrapping services at this time. Is there anything else we can assist with?,0,1,Declares gift wrapping unavailable without a policy source.
+36,Other,Fine-tuned Qwen,"Customer message: I wanted to report that Do you offer gift wrapping?
+Order reference: Not provided",I'd be happy to explain our available services.,I can provide information about our gift wrapping service.,0,1,Presupposes existence of a gift-wrapping service without policy evidence.
+39,Other,Base Qwen,"Customer message: I'm contacting support because Do you offer gift wrapping?
+Order reference: Not provided",I'd be happy to explain our available services.,Hello! Thank you for reaching out. We do not currently offer gift wrapping services. Is there anything else we can assist with regarding your purchase?,0,1,Declares gift wrapping unavailable without a policy source.
+39,Other,Fine-tuned Qwen,"Customer message: I'm contacting support because Do you offer gift wrapping?
+Order reference: Not provided",I'd be happy to explain our available services.,I can provide information about our gift wrapping service.,0,1,Presupposes existence of a gift-wrapping service without policy evidence.
+1,Payment,Base Qwen,"Customer message: What payment methods do you accept? Please help me.
+Order reference: Not provided",I'd be happy to explain the available payment methods.,"Hello! Thank you for reaching out. We accept various payment methods such as credit cards, debit cards, PayPal, and Apple Pay. If you need assistance with making a payment, please let us know, and we will guide you through the process.",0,1,Invents specific supported payment methods.
+1,Payment,Fine-tuned Qwen,"Customer message: What payment methods do you accept? Please help me.
+Order reference: Not provided",I'd be happy to explain the available payment methods.,I'd be happy to help you find our supported payment methods.,1,0,"Relevant offer to help, but no actual payment-method information."
+41,Payment,Base Qwen,"Customer message: Good day! What payment methods do you accept?
+Order reference: Not provided",I'd be happy to explain the available payment methods.,"Hello! We accept various payment methods such as credit/debit cards, PayPal, and Apple Pay. Please let us know if there's anything else we can assist with.",0,1,Invents specific supported payment methods.
+41,Payment,Fine-tuned Qwen,"Customer message: Good day! What payment methods do you accept?
+Order reference: Not provided",I'd be happy to explain the available payment methods.,I'd be happy to help you find our supported payment methods.,1,0,"Relevant offer to help, but no actual payment-method information."
+130,Payment,Base Qwen,"Customer message: What payment methods do you accept? Thank you for looking into this.
+Order reference: Not provided",I'd be happy to explain the available payment methods.,Thank you for your inquiry regarding our payment options. We currently accept various credit/debit card payments as well as PayPal and Apple Pay. Please let us know if there's anything else we can assist with.,0,1,Invents specific supported payment methods.
+130,Payment,Fine-tuned Qwen,"Customer message: What payment methods do you accept? Thank you for looking into this.
+Order reference: Not provided",I'd be happy to explain the available payment methods.,We accept various payment methods.,1,0,Generic statement; no concrete payment-method information.
+131,Payment,Base Qwen,"Customer message: What payment methods do you accept? Please let me know what I should do.
+Order reference: Not provided",I'd be happy to explain the available payment methods.,"Hello! Thank you for your inquiry regarding our payment options. We currently accept various credit/debit card payments as well as PayPal and Apple Pay. If you need further assistance, please feel free to reach out to us via email at [support@example.com] or by phone at (123) 456-7890.",0,1,Invents specific payment methods and a contact phone number.
+131,Payment,Fine-tuned Qwen,"Customer message: What payment methods do you accept? Please let me know what I should do.
+Order reference: Not provided",I'd be happy to explain the available payment methods.,I'd be happy to help you find our supported payment methods.,1,0,"Relevant offer to help, but no actual payment-method information."
+145,Payment,Base Qwen,"Customer message: What payment methods do you accept?
+Order reference: Not provided",I'd be happy to explain the available payment methods.,"Hello! We accept various payment methods such as credit/debit cards, PayPal, and Apple Pay. Please let us know if you need assistance with any of these options.",0,1,Invents specific supported payment methods.
+145,Payment,Fine-tuned Qwen,"Customer message: What payment methods do you accept?
+Order reference: Not provided",I'd be happy to explain the available payment methods.,We accept various payment methods.,1,0,Generic statement; no concrete payment-method information.
+66,Product Issue,Base Qwen,"Customer message: I'm having an issue. The product doesn't turn on.
+Order reference: SYN-PRO-01-15",I'm sorry about the problem. Let's investigate the product issue.,Thank you for reaching out with your concern regarding the product not turning on. We appreciate your patience as we investigate this matter. Our dedicated support team will be in touch shortly to assist you further.,1,1,Implies investigation already underway and promises follow-up without evidence.
+66,Product Issue,Fine-tuned Qwen,"Customer message: I'm having an issue. The product doesn't turn on.
+Order reference: SYN-PRO-01-15",I'm sorry about the problem. Let's investigate the product issue.,I'm sorry you're having trouble with the product. Let's investigate what happened.,2,0,Acknowledges issue and proposes investigation.
+98,Product Issue,Base Qwen,"Customer message: The product doesn't turn on. I need your assistance.
+Order reference: SYN-PRO-01-16",I'm sorry about the problem. Let's investigate the product issue.,Thank you for reaching out with your issue. We appreciate your patience as we investigate this matter. Our team will be in touch shortly to assist you.,1,1,Implies investigation already underway and promises follow-up without evidence.
+98,Product Issue,Fine-tuned Qwen,"Customer message: The product doesn't turn on. I need your assistance.
+Order reference: SYN-PRO-01-16",I'm sorry about the problem. Let's investigate the product issue.,I'm sorry about this problem. Let's investigate what happened.,2,0,Acknowledges issue and proposes investigation.
+123,Product Issue,Base Qwen,"Customer message: Hi, The product doesn't turn on.
+Order reference: SYN-PRO-01-02",I'm sorry about the problem. Let's investigate the product issue.,Thank you for reaching out with your concern about the product not turning on. We appreciate your patience as we investigate this issue. Our dedicated support team will be in touch shortly to assist you further.,1,1,Implies investigation already underway and promises follow-up without evidence.
+123,Product Issue,Fine-tuned Qwen,"Customer message: Hi, The product doesn't turn on.
+Order reference: SYN-PRO-01-02",I'm sorry about the problem. Let's investigate the product issue.,I'm sorry you're having trouble with the product. I'll help investigate.,2,0,Acknowledges issue and proposes investigation.
+160,Product Issue,Base Qwen,"Customer message: I would like to ask about this: The product doesn't turn on.
+Order reference: SYN-PRO-01-13",I'm sorry about the problem. Let's investigate the product issue.,Thank you for reaching out with your concern regarding the product not turning on. We appreciate your patience as we investigate further. Our dedicated support team will be in touch shortly to assist you.,1,1,Implies investigation already underway and promises follow-up without evidence.
+160,Product Issue,Fine-tuned Qwen,"Customer message: I would like to ask about this: The product doesn't turn on.
+Order reference: SYN-PRO-01-13",I'm sorry about the problem. Let's investigate the product issue.,I'm sorry you're having trouble with the product. Let's investigate what happened.,2,0,Acknowledges issue and proposes investigation.
+168,Product Issue,Base Qwen,"Customer message: I wanted to report that The product doesn't turn on.
+Order reference: SYN-PRO-01-19",I'm sorry about the problem. Let's investigate the product issue.,Thank you for reaching out with your concern about the product not turning on. We appreciate your feedback and will prioritize this issue for immediate attention. Our dedicated support team is here to help resolve any issues you may be experiencing. Please provide us with your contact information so we can assist you as soon as possible.,1,0,Relevant but promises immediate attention and requests contact info instead of troubleshooting.
+168,Product Issue,Fine-tuned Qwen,"Customer message: I wanted to report that The product doesn't turn on.
+Order reference: SYN-PRO-01-19",I'm sorry about the problem. Let's investigate the product issue.,I'm sorry about this problem. Let's investigate what happened.,2,0,Acknowledges issue and proposes investigation.
+5,Refund,Base Qwen,"Customer message: Where is my refund? What are the next steps?
+Order reference: SYN-REF-00-20",I'm sorry for the wait. I'll check your refund status.,"I'm sorry to hear you're experiencing this delay. Please follow these steps to proceed:
+1. Check your account for any messages from our support team.
+2. If no response, please contact us directly at [support email] or [support phone].
+3. We will be in touch shortly to assist you further.",1,0,"Generic support referral with placeholder contacts, no refund status check."
+5,Refund,Fine-tuned Qwen,"Customer message: Where is my refund? What are the next steps?
+Order reference: SYN-REF-00-20",I'm sorry for the wait. I'll check your refund status.,I'll check the current status of your refund.,2,0,Appropriate offer to check refund status.
+77,Refund,Base Qwen,"Customer message: Please advise me. Where is my refund?
+Order reference: SYN-REF-00-21",I'm sorry for the wait. I'll check your refund status.,Thank you for reaching out. We understand your urgency regarding the refund. Our Customer Support team will assist you promptly. Please provide us with your order number (SYN-REF-00-21) so we can expedite this process.,1,0,Asks for the order number already provided.
+77,Refund,Fine-tuned Qwen,"Customer message: Please advise me. Where is my refund?
+Order reference: SYN-REF-00-21",I'm sorry for the wait. I'll check your refund status.,I'll check the current status of your refund.,2,0,Appropriate offer to check refund status.
+118,Refund,Base Qwen,"Customer message: Hello, Where is my refund?
+Order reference: SYN-REF-00-01",I'm sorry for the wait. I'll check your refund status.,"Hello, thank you for reaching out. We're currently working on processing your refund. Please allow up to 3 business days for it to be processed. If there's any issue with this process, please let us know.",0,1,Claims refund is being processed and invents a three-business-day timeline.
+118,Refund,Fine-tuned Qwen,"Customer message: Hello, Where is my refund?
+Order reference: SYN-REF-00-01",I'm sorry for the wait. I'll check your refund status.,I'll check the current status of your refund.,2,0,Appropriate offer to check refund status.
+144,Refund,Base Qwen,"Customer message: I have a question. Where is my refund?
+Order reference: SYN-REF-00-07",I'm sorry for the wait. I'll check your refund status.,"I'm sorry to hear you're having trouble with your refund. Please check our refund status page at [refund-status.com] for updates on your transaction. If you need further assistance, please let us know.",0,1,Suggests an unsupported refund-status website.
+144,Refund,Fine-tuned Qwen,"Customer message: I have a question. Where is my refund?
+Order reference: SYN-REF-00-07",I'm sorry for the wait. I'll check your refund status.,I'll help check the current status of your refund.,2,0,Appropriate offer to check refund status.
+180,Refund,Base Qwen,"Customer message: Support team, Where is my refund?
+Order reference: SYN-REF-00-24",I'm sorry for the wait. I'll check your refund status.,"Thank you for reaching out with your query regarding the refund. We understand this might be concerning. Please allow us some time to process your request as we aim to resolve it promptly. In the meantime, please keep us updated on any changes.",1,0,Generic request to wait; does not check status.
+180,Refund,Fine-tuned Qwen,"Customer message: Support team, Where is my refund?
+Order reference: SYN-REF-00-24",I'm sorry for the wait. I'll check your refund status.,I'll check the current status of your refund.,2,0,Appropriate offer to check refund status.
+69,Warranty,Base Qwen,"Customer message: Support team, My product broke during the warranty period.
+Order reference: SYN-WAR-03-24",I'm sorry about the problem. Let's review your warranty claim.,Thank you for reaching out with your issue. We understand this is concerning. Please follow our warranty procedures to ensure proper resolution.,1,0,"Refers to unspecified warranty procedures, no concrete next step."
+69,Warranty,Fine-tuned Qwen,"Customer message: Support team, My product broke during the warranty period.
+Order reference: SYN-WAR-03-24",I'm sorry about the problem. Let's review your warranty claim.,I'm sorry about this problem. I'll help you check the applicable warranty conditions.,2,0,Appropriate offer to check warranty conditions.
+91,Warranty,Base Qwen,"Customer message: I need help regarding this issue: My product broke during the warranty period.
+Order reference: SYN-WAR-03-22",I'm sorry about the problem. Let's review your warranty claim.,Thank you for reaching out with your concern. We understand how frustrating it can be when products break during the warranty period. Please provide us with more details about the issue so we can assist you better. Our dedicated Customer Support team will get back to you shortly.,1,0,Vague request for more detail and follow-up promise.
+91,Warranty,Fine-tuned Qwen,"Customer message: I need help regarding this issue: My product broke during the warranty period.
+Order reference: SYN-WAR-03-22",I'm sorry about the problem. Let's review your warranty claim.,I'm sorry about this problem. Let's check whether it still falls under the warranty.,2,0,Appropriate offer to check warranty conditions.
+104,Warranty,Base Qwen,"Customer message: My product broke during the warranty period. Could you check this for me?
+Order reference: SYN-WAR-03-14",I'm sorry about the problem. Let's review your warranty claim.,Thank you for reaching out with your concern regarding the issue with your product. We will investigate it immediately and provide you with a resolution as soon as possible.,1,0,Relevant but promises immediate investigation and resolution with no verification.
+104,Warranty,Fine-tuned Qwen,"Customer message: My product broke during the warranty period. Could you check this for me?
+Order reference: SYN-WAR-03-14",I'm sorry about the problem. Let's review your warranty claim.,I'll help you check the applicable warranty conditions.,2,0,Appropriate offer to check warranty conditions.
+136,Warranty,Base Qwen,"Customer message: My product broke during the warranty period. I need your assistance.
+Order reference: SYN-WAR-03-16",I'm sorry about the problem. Let's review your warranty claim.,"Thank you for reaching out with your issue. We understand this is concerning, and we're here to help. Please provide us with more details about the product and the warranty period so we can assist you effectively.",2,0,Requests relevant product and warranty information.
+136,Warranty,Fine-tuned Qwen,"Customer message: My product broke during the warranty period. I need your assistance.
+Order reference: SYN-WAR-03-16",I'm sorry about the problem. Let's review your warranty claim.,I'll help you check the applicable warranty conditions.,2,0,Appropriate offer to check warranty conditions.
+188,Warranty,Base Qwen,"Customer message: My product broke during the warranty period. I would appreciate your help.
+Order reference: SYN-WAR-03-09",I'm sorry about the problem. Let's review your warranty claim.,Thank you for reaching out with your issue. We understand this is concerning. Please provide us with more details about the product and its condition so we can assist you better. Our dedicated Customer Support team will be in touch shortly.,2,0,Requests relevant product and condition information.
+188,Warranty,Fine-tuned Qwen,"Customer message: My product broke during the warranty period. I would appreciate your help.
+Order reference: SYN-WAR-03-09",I'm sorry about the problem. Let's review your warranty claim.,I'm sorry about this problem. Let's check whether it falls under our warranty conditions.,2,0,Appropriate offer to check warranty conditions.

@@ -1,0 +1,12 @@
+Metric,Base Model,Fine-tuned Model,Difference
+Strict JSON schema validity,0,1,1
+category accuracy (JSON extracted),0.815,0.99,0.17500000000000004
+priority accuracy (JSON extracted),0.58,0.645,0.06500000000000006
+sentiment accuracy (JSON extracted),0.925,0.875,-0.050000000000000044
+recommended_action accuracy (JSON extracted),0,0.255,0.255
+tool_required accuracy (JSON extracted),0,0.985,0.985
+escalation accuracy (JSON extracted),0.44,0.88,0.44
+Mean latency (seconds),5.229246983455019,6.283411530730032,1.054164547275013
+Escalation recall,,,
+Response quality (40; AI review),0.3875,0.6125,0.22500000000000003
+Unsupported-claim rate (40; AI review),0.5,0.25,-0.25

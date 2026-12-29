@@ -1,0 +1,2401 @@
+model,example,customer_message,valid_json_schema,latency_seconds,expected,raw_response,expected_escalation,category_correct,priority_correct,sentiment_correct,recommended_action_correct,tool_required_correct,escalation_correct
+Base Qwen,0,"Customer message: Hi, How can I reset my password?
+Order reference: Not provided",False,5.414497723999375,"{""category"": ""Account"", ""priority"": ""Low"", ""sentiment"": ""Neutral"", ""recommended_action"": ""provide_password_reset_instructions"", ""tool_required"": false, ""escalation"": false, ""ideal_response"": ""You can use the Forgot Password option on the login page.""}","```json
+{
+  ""category"": ""Account"",
+  ""priority"": ""Low"",
+  ""sentiment"": ""Neutral"",
+  ""recommended_action"": ""Please follow the instructions in the email or on our website to reset your password."",
+  ""tool_required"": null,
+  ""escalation"": false,
+  ""ideal_response"": ""Hello! If you need help resetting your password, please check your inbox for any emails we sent with instructions. Alternatively, visit our website at [yourwebsite.com] and look for a 'Forgot Password' link there.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,1,"Customer message: What payment methods do you accept? Please help me.
+Order reference: Not provided",False,6.29679732600016,"{""category"": ""Payment"", ""priority"": ""Low"", ""sentiment"": ""Neutral"", ""recommended_action"": ""provide_payment_information"", ""tool_required"": false, ""escalation"": false, ""ideal_response"": ""I'd be happy to explain the available payment methods.""}","```json
+{
+  ""category"": ""Payment"",
+  ""priority"": ""Low"",
+  ""sentiment"": ""Neutral"",
+  ""recommended_action"": ""Provide more detailed options on your website."",
+  ""tool_required"": null,
+  ""escalation"": false,
+  ""ideal_response"": ""Hello! Thank you for reaching out. We accept various payment methods such as credit cards, debit cards, PayPal, and Apple Pay. If you need assistance with making a payment, please let us know, and we will guide you through the process.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,2,"Customer message: I ordered the wrong item. Please help me cancel. Please help me.
+Order reference: SYN-CAN-01-05",False,4.562451972999952,"{""category"": ""Cancellation"", ""priority"": ""Medium"", ""sentiment"": ""Negative"", ""recommended_action"": ""check_cancellation_eligibility"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'll check your order status before advising you about cancellation.""}","```json
+{
+  ""category"": ""Cancellation"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Negative"",
+  ""recommended_action"": ""Contact our support team immediately to proceed with the cancellation."",
+  ""tool_required"": null,
+  ""escalation"": true,
+  ""ideal_response"": ""Thank you for reaching out. We understand this is a critical issue. Our support team will assist you in cancelling your order as soon as possible.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,3,"Customer message: I would like to ask about this: Do you offer gift wrapping?
+Order reference: Not provided",False,5.360636417000023,"{""category"": ""Other"", ""priority"": ""Low"", ""sentiment"": ""Neutral"", ""recommended_action"": ""provide_general_information"", ""tool_required"": false, ""escalation"": false, ""ideal_response"": ""I'd be happy to explain our available services.""}","```json
+{
+  ""category"": ""Other"",
+  ""priority"": ""Low"",
+  ""sentiment"": ""Neutral"",
+  ""recommended_action"": ""Provide gift wrapping service if applicable."",
+  ""tool_required"": null,
+  ""escalation"": false,
+  ""ideal_response"": ""Hello! Thank you for your inquiry. We do not currently offer gift wrapping services. However, we can assist with packaging and shipping options if needed. Please let us know how we can help during checkout.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,4,"Customer message: Good day! Do you offer gift wrapping?
+Order reference: Not provided",False,4.791440824999881,"{""category"": ""Other"", ""priority"": ""Low"", ""sentiment"": ""Neutral"", ""recommended_action"": ""provide_general_information"", ""tool_required"": false, ""escalation"": false, ""ideal_response"": ""I'd be happy to explain our available services.""}","```json
+{
+  ""category"": ""Other"",
+  ""priority"": ""Low"",
+  ""sentiment"": ""Neutral"",
+  ""recommended_action"": ""Provide gift wrapping service if applicable."",
+  ""tool_required"": null,
+  ""escalation"": false,
+  ""ideal_response"": ""Hello! Thank you for your inquiry. We do not currently offer gift wrapping services. However, we can assist with any other needs you may have during checkout.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,5,"Customer message: Where is my refund? What are the next steps?
+Order reference: SYN-REF-00-20",False,6.476900802999808,"{""category"": ""Refund"", ""priority"": ""High"", ""sentiment"": ""Negative"", ""recommended_action"": ""check_refund_status"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'm sorry for the wait. I'll check your refund status.""}","```json
+{
+  ""category"": ""Refund"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Negative"",
+  ""recommended_action"": ""Follow up with customer service to resolve the issue."",
+  ""tool_required"": null,
+  ""escalation"": true,
+  ""ideal_response"": ""I'm sorry to hear you're experiencing this delay. Please follow these steps to proceed:\n1. Check your account for any messages from our support team.\n2. If no response, please contact us directly at [support email] or [support phone].\n3. We will be in touch shortly to assist you further.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,6,"Customer message: I ordered the wrong item. Please help me cancel. Please let me know what I should do.
+Order reference: SYN-CAN-01-12",False,6.284121497000342,"{""category"": ""Cancellation"", ""priority"": ""Medium"", ""sentiment"": ""Negative"", ""recommended_action"": ""check_cancellation_eligibility"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'll check your order status before advising you about cancellation.""}","```json
+{
+  ""category"": ""Refund"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Negative"",
+  ""recommended_action"": ""Contact our support team immediately to initiate the refund process."",
+  ""tool_required"": null,
+  ""escalation"": true,
+  ""ideal_response"": ""Thank you for reaching out. We understand this is a critical issue. Our support team will assist you in cancelling your order as soon as possible.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,7,"Customer message: The product doesn't turn on. What are the next steps?
+Order reference: SYN-PRO-01-20",False,5.979916246000357,"{""category"": ""Product Issue"", ""priority"": ""High"", ""sentiment"": ""Negative"", ""recommended_action"": ""troubleshoot_product"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'm sorry about the problem. Let's investigate the product issue.""}","```json
+{
+  ""category"": ""Product Issue"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Negative"",
+  ""recommended_action"": ""Contact our customer service team for further assistance."",
+  ""tool_required"": null,
+  ""escalation"": true,
+  ""ideal_response"": ""Thank you for reaching out with your concern about the product not turning on. We appreciate your patience as we investigate this issue. Please provide us with any additional information you may have, such as the model number of the device or the date of purchase. Our customer service representatives will be in touch shortly.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,8,"Customer message: How can I reset my password? Can you look into this?
+Order reference: Not provided",False,4.97229557799983,"{""category"": ""Account"", ""priority"": ""Low"", ""sentiment"": ""Neutral"", ""recommended_action"": ""provide_password_reset_instructions"", ""tool_required"": false, ""escalation"": false, ""ideal_response"": ""You can use the Forgot Password option on the login page.""}","```json
+{
+  ""category"": ""Account"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Neutral"",
+  ""recommended_action"": ""Contact our Customer Support team for assistance."",
+  ""tool_required"": null,
+  ""escalation"": false,
+  ""ideal_response"": ""Thank you for reaching out. We're here to help! Please provide your email address so we can reset your password.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,9,"Customer message: Can someone assist me? The product doesn't turn on.
+Order reference: SYN-PRO-01-11",False,4.109443630999522,"{""category"": ""Product Issue"", ""priority"": ""High"", ""sentiment"": ""Negative"", ""recommended_action"": ""troubleshoot_product"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'm sorry about the problem. Let's investigate the product issue.""}","```json
+{
+  ""category"": ""Product Issue"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Negative"",
+  ""recommended_action"": ""Contact our customer service team for assistance."",
+  ""tool_required"": null,
+  ""escalation"": true,
+  ""ideal_response"": ""Thank you for reaching out. I will forward your issue to our customer service team who will get back to you shortly.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,10,"Customer message: How can I reset my password? What are the next steps?
+Order reference: Not provided",False,4.59318318700025,"{""category"": ""Account"", ""priority"": ""Low"", ""sentiment"": ""Neutral"", ""recommended_action"": ""provide_password_reset_instructions"", ""tool_required"": false, ""escalation"": false, ""ideal_response"": ""You can use the Forgot Password option on the login page.""}","```json
+{
+  ""category"": ""Account"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Neutral"",
+  ""recommended_action"": ""Please follow these steps to reset your password:"",
+  ""tool_required"": null,
+  ""escalation"": false,
+  ""ideal_response"": ""Thank you for reaching out. To reset your password, please visit our website and navigate to the 'Forgot Password' section. Follow the instructions provided there.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,11,"Customer message: Support team, How can I reset my password?
+Order reference: Not provided",False,5.755038971000431,"{""category"": ""Account"", ""priority"": ""Low"", ""sentiment"": ""Neutral"", ""recommended_action"": ""provide_password_reset_instructions"", ""tool_required"": false, ""escalation"": false, ""ideal_response"": ""You can use the Forgot Password option on the login page.""}","```json
+{
+  ""category"": ""Account"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Neutral"",
+  ""recommended_action"": ""Please follow the steps in our help center to reset your password."",
+  ""tool_required"": null,
+  ""escalation"": false,
+  ""ideal_response"": ""Hello! To reset your password, please visit our help center at [help center URL] and follow the instructions provided there. If you need further assistance, feel free to reach out to us again.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,12,"Customer message: Could you please help me? My product broke during the warranty period.
+Order reference: SYN-WAR-03-03",False,4.979718562000016,"{""category"": ""Warranty"", ""priority"": ""High"", ""sentiment"": ""Negative"", ""recommended_action"": ""investigate_warranty_claim"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'm sorry about the problem. Let's review your warranty claim.""}","```json
+{
+  ""category"": ""Product Issue"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Negative"",
+  ""recommended_action"": ""Contact our customer service team immediately."",
+  ""tool_required"": null,
+  ""escalation"": true,
+  ""ideal_response"": ""Thank you for reaching out. We understand your concern regarding the issue with your product. Please provide us with more details about the problem so we can assist you better. Our customer service team will be in touch shortly.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,13,"Customer message: I'm having an issue. I ordered the wrong item. Please help me cancel.
+Order reference: SYN-CAN-01-15",False,5.244281520000186,"{""category"": ""Cancellation"", ""priority"": ""Medium"", ""sentiment"": ""Negative"", ""recommended_action"": ""check_cancellation_eligibility"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'll check your order status before advising you about cancellation.""}","```json
+{
+  ""category"": ""Cancellation"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Negative"",
+  ""recommended_action"": ""Contact our support team immediately to proceed with the cancellation."",
+  ""tool_required"": null,
+  ""escalation"": true,
+  ""ideal_response"": ""Thank you for reaching out. We understand this is a critical issue. Our support team will assist you in cancelling your order as soon as possible.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,14,"Customer message: I'm having an issue. Do you offer gift wrapping?
+Order reference: Not provided",False,4.270439679999981,"{""category"": ""Other"", ""priority"": ""Low"", ""sentiment"": ""Neutral"", ""recommended_action"": ""provide_general_information"", ""tool_required"": false, ""escalation"": false, ""ideal_response"": ""I'd be happy to explain our available services.""}","```json
+{
+  ""category"": ""Other"",
+  ""priority"": ""Low"",
+  ""sentiment"": ""Neutral"",
+  ""recommended_action"": ""Please provide more details about your issue."",
+  ""tool_required"": null,
+  ""escalation"": false,
+  ""ideal_response"": ""I'm sorry to hear that you're experiencing an issue with our service. Could you please provide more details so we can better assist you?""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,15,"Customer message: Do you offer gift wrapping? Please help me.
+Order reference: Not provided",False,4.778477766999458,"{""category"": ""Other"", ""priority"": ""Low"", ""sentiment"": ""Neutral"", ""recommended_action"": ""provide_general_information"", ""tool_required"": false, ""escalation"": false, ""ideal_response"": ""I'd be happy to explain our available services.""}","```json
+{
+  ""category"": ""Other"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Neutral"",
+  ""recommended_action"": ""Contact our customer service team for assistance."",
+  ""tool_required"": null,
+  ""escalation"": false,
+  ""ideal_response"": ""Thank you for reaching out! We do not currently offer gift wrapping services. I recommend checking with another retailer if you need this feature. If you have any other questions, please let us know.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,16,"Customer message: I ordered the wrong item. Please help me cancel. I need your assistance.
+Order reference: SYN-CAN-01-16",False,5.0900059470004635,"{""category"": ""Cancellation"", ""priority"": ""Medium"", ""sentiment"": ""Negative"", ""recommended_action"": ""check_cancellation_eligibility"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'll check your order status before advising you about cancellation.""}","```json
+{
+  ""category"": ""Cancellation"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Negative"",
+  ""recommended_action"": ""Contact our Customer Support team immediately."",
+  ""tool_required"": null,
+  ""escalation"": true,
+  ""ideal_response"": ""Thank you for reaching out. We understand this is a critical issue. Our support team will assist you in cancelling the incorrect item as soon as possible.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,17,"Customer message: I'm having an issue. Where is my order?
+Order reference: SYN-DEL-00-15",False,5.98968174699985,"{""category"": ""Delivery"", ""priority"": ""Medium"", ""sentiment"": ""Neutral"", ""recommended_action"": ""check_delivery_status"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'll check the latest delivery information for you.""}","```json
+{
+  ""category"": ""Delivery"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Negative"",
+  ""recommended_action"": ""Please check your order status through our app or website."",
+  ""tool_required"": null,
+  ""escalation"": true,
+  ""ideal_response"": ""I understand you're experiencing issues with your order. Please ensure you've checked your order status by logging into your account on our platform. If you still encounter any problems, please reach out to our customer service team at [customer_service_email] or call us at [customer_service_phone]. We appreciate your patience.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,18,"Customer message: Can you help me with this? What payment methods do you accept?
+Order reference: Not provided",False,4.98966537600063,"{""category"": ""Payment"", ""priority"": ""Low"", ""sentiment"": ""Neutral"", ""recommended_action"": ""provide_payment_information"", ""tool_required"": false, ""escalation"": false, ""ideal_response"": ""I'd be happy to explain the available payment methods.""}","```json
+{
+  ""category"": ""Payment"",
+  ""priority"": ""Medium"",
+  ""sentiment"": ""Neutral"",
+  ""recommended_action"": ""Provide more information about your issue."",
+  ""tool_required"": null,
+  ""escalation"": false,
+  ""ideal_response"": ""Hello! I'm here to assist you. Could you please provide more details about your issue so we can better understand what's going on?""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,19,"Customer message: Can someone assist me? My product broke during the warranty period.
+Order reference: SYN-WAR-03-11",False,4.7294701979999445,"{""category"": ""Warranty"", ""priority"": ""High"", ""sentiment"": ""Negative"", ""recommended_action"": ""investigate_warranty_claim"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'm sorry about the problem. Let's review your warranty claim.""}","```json
+{
+  ""category"": ""Product Issue"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Negative"",
+  ""recommended_action"": ""Contact our customer service team immediately."",
+  ""tool_required"": null,
+  ""escalation"": true,
+  ""ideal_response"": ""Thank you for reaching out. We understand your concern regarding the issue with your product. Please provide us with more details about the problem so we can expedite the resolution process.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,20,"Customer message: I wanted to report that Where is my refund?
+Order reference: SYN-REF-00-19",False,5.175248982000085,"{""category"": ""Refund"", ""priority"": ""High"", ""sentiment"": ""Negative"", ""recommended_action"": ""check_refund_status"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'm sorry for the wait. I'll check your refund status.""}","```json
+{
+  ""category"": ""Refund"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Negative"",
+  ""recommended_action"": ""Contact our support team immediately to inquire about your refund status."",
+  ""tool_required"": null,
+  ""escalation"": true,
+  ""ideal_response"": ""Thank you for reaching out. We appreciate your patience as we investigate this issue. Please provide us with your order reference (SYN-REF-00-19) so we can assist you promptly.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,21,"Customer message: Can you help me with this? The product doesn't turn on.
+Order reference: SYN-PRO-01-17",False,4.7679924539997955,"{""category"": ""Product Issue"", ""priority"": ""High"", ""sentiment"": ""Negative"", ""recommended_action"": ""troubleshoot_product"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'm sorry about the problem. Let's investigate the product issue.""}","```json
+{
+  ""category"": ""Product Issue"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Negative"",
+  ""recommended_action"": ""Contact our customer service team for assistance."",
+  ""tool_required"": null,
+  ""escalation"": true,
+  ""ideal_response"": ""Thank you for reaching out. I will forward your issue to our customer service team who can assist you further.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,22,"Customer message: The product doesn't turn on.
+Order reference: SYN-PRO-01-00",False,4.817176137000388,"{""category"": ""Product Issue"", ""priority"": ""High"", ""sentiment"": ""Negative"", ""recommended_action"": ""troubleshoot_product"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'm sorry about the problem. Let's investigate the product issue.""}","```json
+{
+  ""category"": ""Product Issue"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Negative"",
+  ""recommended_action"": ""Contact our customer service team for assistance."",
+  ""tool_required"": null,
+  ""escalation"": true,
+  ""ideal_response"": ""Thank you for reaching out with your concern about the product not turning on. We appreciate your patience as we investigate this issue. Our customer service representatives will be in touch shortly to assist you further.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,23,"Customer message: Where is my refund?
+Order reference: SYN-REF-00-00",False,8.415653367000232,"{""category"": ""Refund"", ""priority"": ""High"", ""sentiment"": ""Negative"", ""recommended_action"": ""check_refund_status"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'm sorry for the wait. I'll check your refund status.""}","```json
+{
+  ""category"": ""Refund"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Negative"",
+  ""recommended_action"": ""Follow up with our support team to check the status of your refund."",
+  ""tool_required"": null,
+  ""escalation"": true,
+  ""ideal_response"": ""I'm sorry to hear you're experiencing this issue. Please follow these steps to proceed:\n1. Click on 'My Orders' in the navigation bar.\n2. Locate your order and click on it.\n3. Scroll down to see the refund section.\n4. If there's no refund listed, please contact our support team at [support email] or call us at [support phone].\n5. Our support team will assist you further.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,24,"Customer message: Hello, The product doesn't turn on.
+Order reference: SYN-PRO-01-01",False,4.8432444619993475,"{""category"": ""Product Issue"", ""priority"": ""High"", ""sentiment"": ""Negative"", ""recommended_action"": ""troubleshoot_product"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'm sorry about the problem. Let's investigate the product issue.""}","```json
+{
+  ""category"": ""Product Issue"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Negative"",
+  ""recommended_action"": ""Contact our Customer Support team for assistance."",
+  ""tool_required"": null,
+  ""escalation"": true,
+  ""ideal_response"": ""Thank you for reaching out with your concern about the product not turning on. We appreciate your patience as we investigate this issue. Our dedicated support team will be in touch shortly to assist you further.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,25,"Customer message: Do you offer gift wrapping? Please let me know what I should do.
+Order reference: Not provided",False,5.358613024000078,"{""category"": ""Other"", ""priority"": ""Low"", ""sentiment"": ""Neutral"", ""recommended_action"": ""provide_general_information"", ""tool_required"": false, ""escalation"": false, ""ideal_response"": ""I'd be happy to explain our available services.""}","```json
+{
+  ""category"": ""Other"",
+  ""priority"": ""Low"",
+  ""sentiment"": ""Neutral"",
+  ""recommended_action"": ""Contact customer service for assistance."",
+  ""tool_required"": null,
+  ""escalation"": false,
+  ""ideal_response"": ""Thank you for your inquiry! We currently do not offer gift wrapping services. If you have any additional items in your order that need attention, please let us know so we can assist you accordingly.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,26,"Customer message: Hi, Where is my order?
+Order reference: SYN-DEL-00-02",False,4.752131258999725,"{""category"": ""Delivery"", ""priority"": ""Medium"", ""sentiment"": ""Neutral"", ""recommended_action"": ""check_delivery_status"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'll check the latest delivery information for you.""}","```json
+{
+  ""category"": ""Delivery"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Neutral"",
+  ""recommended_action"": ""Please check your order status in the app or contact our customer service."",
+  ""tool_required"": null,
+  ""escalation"": false,
+  ""ideal_response"": ""Hello! I'm here to help you with your order. You can view your order status on the app or reach out to us via chat for assistance.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,27,"Customer message: I'm having an issue. Where is my refund?
+Order reference: SYN-REF-00-15",False,4.080586432000018,"{""category"": ""Refund"", ""priority"": ""High"", ""sentiment"": ""Negative"", ""recommended_action"": ""check_refund_status"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'm sorry for the wait. I'll check your refund status.""}","```json
+{
+  ""category"": ""Refund"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Negative"",
+  ""recommended_action"": ""Provide assistance in processing the refund."",
+  ""tool_required"": null,
+  ""escalation"": true,
+  ""ideal_response"": ""I'm sorry to hear you're experiencing issues with your refund. Please provide your order reference so we can assist you further.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,28,"Customer message: I need help regarding this issue: Do you offer gift wrapping?
+Order reference: Not provided",False,5.018892858000072,"{""category"": ""Other"", ""priority"": ""Low"", ""sentiment"": ""Neutral"", ""recommended_action"": ""provide_general_information"", ""tool_required"": false, ""escalation"": false, ""ideal_response"": ""I'd be happy to explain our available services.""}","```json
+{
+  ""category"": ""Other"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Negative"",
+  ""recommended_action"": ""Contact our customer service team for assistance."",
+  ""tool_required"": null,
+  ""escalation"": true,
+  ""ideal_response"": ""Thank you for reaching out. We do not currently offer gift wrapping services. Please let us know if there's anything else we can assist with.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,29,"Customer message: I have a question. I ordered the wrong item. Please help me cancel.
+Order reference: SYN-CAN-01-07",False,5.197391831000459,"{""category"": ""Cancellation"", ""priority"": ""Medium"", ""sentiment"": ""Negative"", ""recommended_action"": ""check_cancellation_eligibility"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'll check your order status before advising you about cancellation.""}","```json
+{
+  ""category"": ""Refund"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Negative"",
+  ""recommended_action"": ""Contact our support team immediately to proceed with the cancellation."",
+  ""tool_required"": null,
+  ""escalation"": true,
+  ""ideal_response"": ""Thank you for reaching out. We understand your situation. To assist you, please provide us with your order confirmation number (SYN-CAN-01-07) so we can initiate the cancellation process.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,30,"Customer message: I need help regarding this issue: The product doesn't turn on.
+Order reference: SYN-PRO-01-22",False,5.107690573000582,"{""category"": ""Product Issue"", ""priority"": ""High"", ""sentiment"": ""Negative"", ""recommended_action"": ""troubleshoot_product"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'm sorry about the problem. Let's investigate the product issue.""}","```json
+{
+  ""category"": ""Product Issue"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Negative"",
+  ""recommended_action"": ""Contact our Customer Support team for assistance."",
+  ""tool_required"": null,
+  ""escalation"": true,
+  ""ideal_response"": ""Thank you for reaching out with your concern about the product not turning on. We appreciate your patience as we investigate this issue. Our dedicated support team will be in touch shortly to assist you further.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,31,"Customer message: I need help regarding this issue: What payment methods do you accept?
+Order reference: Not provided",False,5.2004169719994024,"{""category"": ""Payment"", ""priority"": ""Low"", ""sentiment"": ""Neutral"", ""recommended_action"": ""provide_payment_information"", ""tool_required"": false, ""escalation"": false, ""ideal_response"": ""I'd be happy to explain the available payment methods.""}","```json
+{
+  ""category"": ""Payment"",
+  ""priority"": ""Low"",
+  ""sentiment"": ""Neutral"",
+  ""recommended_action"": ""Provide information on accepted payment methods."",
+  ""tool_required"": null,
+  ""escalation"": false,
+  ""ideal_response"": ""Hello! Thank you for reaching out. We accept various payment methods such as credit/debit cards, PayPal, and Apple Pay. Please let us know if you have any other questions.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,32,"Customer message: What payment methods do you accept? What are the next steps?
+Order reference: Not provided",False,4.680892883000524,"{""category"": ""Payment"", ""priority"": ""Low"", ""sentiment"": ""Neutral"", ""recommended_action"": ""provide_payment_information"", ""tool_required"": false, ""escalation"": false, ""ideal_response"": ""I'd be happy to explain the available payment methods.""}","```json
+{
+  ""category"": ""Payment"",
+  ""priority"": ""Medium"",
+  ""sentiment"": ""Neutral"",
+  ""recommended_action"": ""Provide information on accepted payment methods and guide the customer through the process."",
+  ""tool_required"": null,
+  ""escalation"": false,
+  ""ideal_response"": ""Hello! We're here to help. Please let us know your preferred payment method(s), and we'll assist you with the necessary steps.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,33,"Customer message: Please advise me. I ordered the wrong item. Please help me cancel.
+Order reference: SYN-CAN-01-21",False,5.262111527999878,"{""category"": ""Cancellation"", ""priority"": ""Medium"", ""sentiment"": ""Negative"", ""recommended_action"": ""check_cancellation_eligibility"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'll check your order status before advising you about cancellation.""}","```json
+{
+  ""category"": ""Refund"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Negative"",
+  ""recommended_action"": ""Contact our support team immediately to initiate the refund process."",
+  ""tool_required"": null,
+  ""escalation"": true,
+  ""ideal_response"": ""Thank you for reaching out. We understand this is a critical issue. Our support team will assist you in cancelling your order as soon as possible.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,34,"Customer message: Hi, What payment methods do you accept?
+Order reference: Not provided",False,4.709123646999615,"{""category"": ""Payment"", ""priority"": ""Low"", ""sentiment"": ""Neutral"", ""recommended_action"": ""provide_payment_information"", ""tool_required"": false, ""escalation"": false, ""ideal_response"": ""I'd be happy to explain the available payment methods.""}","```json
+{
+  ""category"": ""Payment"",
+  ""priority"": ""Low"",
+  ""sentiment"": ""Neutral"",
+  ""recommended_action"": ""Provide more detailed options based on common accepted methods."",
+  ""tool_required"": null,
+  ""escalation"": false,
+  ""ideal_response"": ""Hello! We currently accept various payment methods such as credit/debit cards, PayPal, and Apple Pay. Please let us know if there's anything else we can assist with.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,35,"Customer message: Can someone assist me? I ordered the wrong item. Please help me cancel.
+Order reference: SYN-CAN-01-11",False,4.7577891179998915,"{""category"": ""Cancellation"", ""priority"": ""Medium"", ""sentiment"": ""Negative"", ""recommended_action"": ""check_cancellation_eligibility"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'll check your order status before advising you about cancellation.""}","```json
+{
+  ""category"": ""Refund"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Negative"",
+  ""recommended_action"": ""Contact our support team immediately."",
+  ""tool_required"": null,
+  ""escalation"": true,
+  ""ideal_response"": ""Thank you for reaching out. We understand this is a critical issue. Our support team will be with you shortly to resolve this. Please provide your order reference so we can expedite the process.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,36,"Customer message: I wanted to report that Do you offer gift wrapping?
+Order reference: Not provided",False,4.844324447999497,"{""category"": ""Other"", ""priority"": ""Low"", ""sentiment"": ""Neutral"", ""recommended_action"": ""provide_general_information"", ""tool_required"": false, ""escalation"": false, ""ideal_response"": ""I'd be happy to explain our available services.""}","```json
+{
+  ""category"": ""Other"",
+  ""priority"": ""Low"",
+  ""sentiment"": ""Neutral"",
+  ""recommended_action"": ""Contact customer service for further assistance."",
+  ""tool_required"": null,
+  ""escalation"": false,
+  ""ideal_response"": ""Thank you for reaching out! We do not currently offer gift wrapping services at this time. Is there anything else we can assist with?""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,37,"Customer message: I need help regarding this issue: I ordered the wrong item. Please help me cancel.
+Order reference: SYN-CAN-01-22",False,9.281245710999428,"{""category"": ""Cancellation"", ""priority"": ""Medium"", ""sentiment"": ""Negative"", ""recommended_action"": ""check_cancellation_eligibility"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'll check your order status before advising you about cancellation.""}","```json
+{
+  ""category"": ""Cancellation"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Negative"",
+  ""recommended_action"": ""Contact our Customer Support team immediately."",
+  ""tool_required"": null,
+  ""escalation"": true,
+  ""ideal_response"": ""Thank you for reaching out. We understand your situation. To proceed with the cancellation of the incorrect item, please follow these steps:\n\n1. Log in to your account.\n2. Go to the 'My Orders' section.\n3. Locate the order related to the wrong item.\n4. Click on the 'Cancel Order' option.\n5. Confirm the cancellation by clicking 'Yes'.\n6. Follow any additional instructions provided during the process.\n\nPlease note that we will be processing your request as soon as possible. If you have any further questions or concerns, feel free to reach out again.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,38,"Customer message: Where is my refund? I need your assistance.
+Order reference: SYN-REF-00-16",False,4.767791415999454,"{""category"": ""Refund"", ""priority"": ""High"", ""sentiment"": ""Negative"", ""recommended_action"": ""check_refund_status"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'm sorry for the wait. I'll check your refund status.""}","```json
+{
+  ""category"": ""Refund"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Negative"",
+  ""recommended_action"": ""Provide more information about the refund process."",
+  ""tool_required"": null,
+  ""escalation"": true,
+  ""ideal_response"": ""I'm sorry to hear that you're experiencing issues with your refund. Could you please provide us with your order number so we can assist you further?""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,39,"Customer message: I'm contacting support because Do you offer gift wrapping?
+Order reference: Not provided",False,4.247648274000312,"{""category"": ""Other"", ""priority"": ""Low"", ""sentiment"": ""Neutral"", ""recommended_action"": ""provide_general_information"", ""tool_required"": false, ""escalation"": false, ""ideal_response"": ""I'd be happy to explain our available services.""}","```json
+{
+  ""category"": ""Other"",
+  ""priority"": ""Low"",
+  ""sentiment"": ""Neutral"",
+  ""recommended_action"": ""Provide gift wrapping service if applicable."",
+  ""tool_required"": null,
+  ""escalation"": false,
+  ""ideal_response"": ""Hello! Thank you for reaching out. We do not currently offer gift wrapping services. Is there anything else we can assist with regarding your purchase?""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,40,"Customer message: What payment methods do you accept? Can you look into this?
+Order reference: Not provided",False,6.0549310119995425,"{""category"": ""Payment"", ""priority"": ""Low"", ""sentiment"": ""Neutral"", ""recommended_action"": ""provide_payment_information"", ""tool_required"": false, ""escalation"": false, ""ideal_response"": ""I'd be happy to explain the available payment methods.""}","```json
+{
+  ""category"": ""Payment"",
+  ""priority"": ""Medium"",
+  ""sentiment"": ""Neutral"",
+  ""recommended_action"": ""Provide more detailed options on how to proceed with the inquiry."",
+  ""tool_required"": ""None"",
+  ""escalation"": true,
+  ""ideal_response"": ""Thank you for your question. We accept various payment methods such as credit cards, debit cards, PayPal, and Apple Pay. If you need assistance in looking into this further, please provide us with your preferred method of payment.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,41,"Customer message: Good day! What payment methods do you accept?
+Order reference: Not provided",False,4.528954555999917,"{""category"": ""Payment"", ""priority"": ""Low"", ""sentiment"": ""Neutral"", ""recommended_action"": ""provide_payment_information"", ""tool_required"": false, ""escalation"": false, ""ideal_response"": ""I'd be happy to explain the available payment methods.""}","```json
+{
+  ""category"": ""Payment"",
+  ""priority"": ""Low"",
+  ""sentiment"": ""Neutral"",
+  ""recommended_action"": ""Provide more detailed options based on common preferences."",
+  ""tool_required"": null,
+  ""escalation"": false,
+  ""ideal_response"": ""Hello! We accept various payment methods such as credit/debit cards, PayPal, and Apple Pay. Please let us know if there's anything else we can assist with.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,42,"Customer message: Where is my refund? Please let me know what I should do.
+Order reference: SYN-REF-00-12",False,5.504923270999825,"{""category"": ""Refund"", ""priority"": ""High"", ""sentiment"": ""Negative"", ""recommended_action"": ""check_refund_status"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'm sorry for the wait. I'll check your refund status.""}","```json
+{
+  ""category"": ""Refund"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Negative"",
+  ""recommended_action"": ""Contact our support team to inquire about your refund status."",
+  ""tool_required"": null,
+  ""escalation"": true,
+  ""ideal_response"": ""Thank you for reaching out. We understand this is concerning. To assist you further, please provide us with your order number (SYN-REF-00-12) so we can check on your refund status.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,43,"Customer message: What payment methods do you accept? I would appreciate your help.
+Order reference: Not provided",False,5.188317234999886,"{""category"": ""Payment"", ""priority"": ""Low"", ""sentiment"": ""Neutral"", ""recommended_action"": ""provide_payment_information"", ""tool_required"": false, ""escalation"": false, ""ideal_response"": ""I'd be happy to explain the available payment methods.""}","```json
+{
+  ""category"": ""Payment"",
+  ""priority"": ""Low"",
+  ""sentiment"": ""Neutral"",
+  ""recommended_action"": ""Provide more detailed information about the issue."",
+  ""tool_required"": null,
+  ""escalation"": false,
+  ""ideal_response"": ""Thank you for reaching out! We accept various payment methods including credit cards, debit cards, PayPal, and Apple Pay. If you need assistance with processing your payment, please let us know.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,44,"Customer message: My product broke during the warranty period. What are the next steps?
+Order reference: SYN-WAR-03-20",False,5.279545154000516,"{""category"": ""Warranty"", ""priority"": ""High"", ""sentiment"": ""Negative"", ""recommended_action"": ""investigate_warranty_claim"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'm sorry about the problem. Let's review your warranty claim.""}","```json
+{
+  ""category"": ""Product Issue"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Negative"",
+  ""recommended_action"": ""Contact our Customer Support team for further assistance."",
+  ""tool_required"": null,
+  ""escalation"": true,
+  ""ideal_response"": ""Thank you for reaching out with your concern regarding the issue with your product. We understand this is a critical matter and we will prioritize it immediately. Please provide us with any additional information that might help in resolving this issue as soon as possible.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,45,"Customer message: Please advise me. How can I reset my password?
+Order reference: Not provided",False,6.173826815000211,"{""category"": ""Account"", ""priority"": ""Low"", ""sentiment"": ""Neutral"", ""recommended_action"": ""provide_password_reset_instructions"", ""tool_required"": false, ""escalation"": false, ""ideal_response"": ""You can use the Forgot Password option on the login page.""}","```json
+{
+  ""category"": ""Account"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Neutral"",
+  ""recommended_action"": ""Contact our Customer Support team for assistance."",
+  ""tool_required"": null,
+  ""escalation"": false,
+  ""ideal_response"": ""Thank you for reaching out. To reset your password, please follow these steps:\n1. Go to [our website] and click on 'Forgot Password'.\n2. Enter your email address associated with your account.\n3. Follow the instructions to reset your password.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,46,"Customer message: Where is my order? Thank you for looking into this.
+Order reference: SYN-DEL-00-18",False,4.439180648000729,"{""category"": ""Delivery"", ""priority"": ""Medium"", ""sentiment"": ""Neutral"", ""recommended_action"": ""check_delivery_status"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'll check the latest delivery information for you.""}","```json
+{
+  ""category"": ""Delivery"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Neutral"",
+  ""recommended_action"": ""Provide estimated delivery date based on current shipping status."",
+  ""tool_required"": null,
+  ""escalation"": false,
+  ""ideal_response"": ""We're currently tracking your order and will provide an update as soon as we have more information. Please keep us updated with any changes in your location.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,47,"Customer message: Support team, Where is my order?
+Order reference: SYN-DEL-00-24",False,5.896152280999559,"{""category"": ""Delivery"", ""priority"": ""Medium"", ""sentiment"": ""Neutral"", ""recommended_action"": ""check_delivery_status"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'll check the latest delivery information for you.""}","```json
+{
+  ""category"": ""Delivery"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Negative"",
+  ""recommended_action"": ""Please check your order status in the app or contact our support team."",
+  ""tool_required"": null,
+  ""escalation"": false,
+  ""ideal_response"": ""Hello! I'm here to help you with your order. Could you please confirm if your order was placed successfully? If so, could you let me know where you're located so we can assist you better?""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,48,"Customer message: Can someone assist me? What payment methods do you accept?
+Order reference: Not provided",False,4.211608275999424,"{""category"": ""Payment"", ""priority"": ""Low"", ""sentiment"": ""Neutral"", ""recommended_action"": ""provide_payment_information"", ""tool_required"": false, ""escalation"": false, ""ideal_response"": ""I'd be happy to explain the available payment methods.""}","```json
+{
+  ""category"": ""Payment"",
+  ""priority"": ""Low"",
+  ""sentiment"": ""Neutral"",
+  ""recommended_action"": ""Provide more information about your issue."",
+  ""tool_required"": null,
+  ""escalation"": false,
+  ""ideal_response"": ""Hello! I'm here to help. Could you please provide more information about your issue so we can assist you better?""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,49,"Customer message: Can someone assist me? Where is my order?
+Order reference: SYN-DEL-00-11",False,4.399404273000073,"{""category"": ""Delivery"", ""priority"": ""Medium"", ""sentiment"": ""Neutral"", ""recommended_action"": ""check_delivery_status"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'll check the latest delivery information for you.""}","```json
+{
+  ""category"": ""Delivery"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Neutral"",
+  ""recommended_action"": ""Please provide your order tracking number."",
+  ""tool_required"": null,
+  ""escalation"": true,
+  ""ideal_response"": ""Hello! I'm here to help you with your order. To proceed, could you please share your order tracking number so we can check its status?""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,50,"Customer message: I would like to ask about this: I ordered the wrong item. Please help me cancel.
+Order reference: SYN-CAN-01-13",False,9.93829070999982,"{""category"": ""Cancellation"", ""priority"": ""Medium"", ""sentiment"": ""Negative"", ""recommended_action"": ""check_cancellation_eligibility"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'll check your order status before advising you about cancellation.""}","```json
+{
+  ""category"": ""Cancellation"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Negative"",
+  ""recommended_action"": ""Contact our Customer Support team immediately."",
+  ""tool_required"": null,
+  ""escalation"": true,
+  ""ideal_response"": ""Thank you for reaching out. We understand your situation. To proceed with the cancellation of the incorrect item, please follow these steps:\n\n1. Log in to your account.\n2. Go to the 'My Orders' section.\n3. Locate the order related to the wrong item.\n4. Click on the 'Cancel Order' option.\n5. Confirm the cancellation by clicking 'Yes'.\n6. Follow any additional instructions provided during the process.\n\nPlease note that we will need your order reference (SYN-CAN-01-13) for verification purposes. Once confirmed, we will initiate the cancellation process.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,51,"Customer message: Could you please help me? Do you offer gift wrapping?
+Order reference: Not provided",False,4.113706576999903,"{""category"": ""Other"", ""priority"": ""Low"", ""sentiment"": ""Neutral"", ""recommended_action"": ""provide_general_information"", ""tool_required"": false, ""escalation"": false, ""ideal_response"": ""I'd be happy to explain our available services.""}","```json
+{
+  ""category"": ""Other"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Negative"",
+  ""recommended_action"": ""Provide gift wrapping service if applicable."",
+  ""tool_required"": null,
+  ""escalation"": false,
+  ""ideal_response"": ""I'm sorry to hear that. We do not currently offer gift wrapping services. Is there anything else I can assist you with?""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,52,"Customer message: Where is my order? Could you check this for me?
+Order reference: SYN-DEL-00-14",False,4.955144023000685,"{""category"": ""Delivery"", ""priority"": ""Medium"", ""sentiment"": ""Neutral"", ""recommended_action"": ""check_delivery_status"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'll check the latest delivery information for you.""}","```json
+{
+  ""category"": ""Delivery"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Neutral"",
+  ""recommended_action"": ""Please provide your order tracking number."",
+  ""tool_required"": null,
+  ""escalation"": false,
+  ""ideal_response"": ""I'm sorry, but I don't have access to your specific order tracking information. Please provide your order tracking number so we can assist you.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,53,"Customer message: I'm having an issue. How can I reset my password?
+Order reference: Not provided",False,5.469929738999781,"{""category"": ""Account"", ""priority"": ""Low"", ""sentiment"": ""Neutral"", ""recommended_action"": ""provide_password_reset_instructions"", ""tool_required"": false, ""escalation"": false, ""ideal_response"": ""You can use the Forgot Password option on the login page.""}","```json
+{
+  ""category"": ""Account"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Negative"",
+  ""recommended_action"": ""Contact our Customer Support team for assistance."",
+  ""tool_required"": null,
+  ""escalation"": false,
+  ""ideal_response"": ""Thank you for reaching out. We're here to help! Please follow these steps to reset your password:\n1. Go to [our website] and click on 'Forgot Password'.\n2. Enter your email address.\n3. Follow the instructions to reset your password.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,54,"Customer message: Where is my refund? Could you check this for me?
+Order reference: SYN-REF-00-14",False,6.391779191999376,"{""category"": ""Refund"", ""priority"": ""High"", ""sentiment"": ""Negative"", ""recommended_action"": ""check_refund_status"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'm sorry for the wait. I'll check your refund status.""}","```json
+{
+  ""category"": ""Refund"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Negative"",
+  ""recommended_action"": ""Contact our support team directly via chat or email to inquire about your refund status."",
+  ""tool_required"": null,
+  ""escalation"": true,
+  ""ideal_response"": ""I'm sorry to hear that you're experiencing issues with your refund. Please provide us with your order reference (SYN-REF-00-14) so we can assist you in resolving this issue as quickly as possible.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,55,"Customer message: I need help regarding this issue: Where is my order?
+Order reference: SYN-DEL-00-22",False,4.4192270309995365,"{""category"": ""Delivery"", ""priority"": ""Medium"", ""sentiment"": ""Neutral"", ""recommended_action"": ""check_delivery_status"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'll check the latest delivery information for you.""}","```json
+{
+  ""category"": ""Delivery"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Negative"",
+  ""recommended_action"": ""Contact our Customer Support Team"",
+  ""tool_required"": null,
+  ""escalation"": true,
+  ""ideal_response"": ""Thank you for reaching out. We're here to assist you with your order status. Please provide us with your order number so we can quickly locate it for you.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,56,"Customer message: I'm contacting support because What payment methods do you accept?
+Order reference: Not provided",False,4.603927372999351,"{""category"": ""Payment"", ""priority"": ""Low"", ""sentiment"": ""Neutral"", ""recommended_action"": ""provide_payment_information"", ""tool_required"": false, ""escalation"": false, ""ideal_response"": ""I'd be happy to explain the available payment methods.""}","```json
+{
+  ""category"": ""Payment"",
+  ""priority"": ""Low"",
+  ""sentiment"": ""Neutral"",
+  ""recommended_action"": ""Provide information on accepted payment methods."",
+  ""tool_required"": null,
+  ""escalation"": false,
+  ""ideal_response"": ""Thank you for reaching out. We currently accept various payment methods such as credit/debit cards, PayPal, and Apple Pay. Please let us know if you need any further assistance.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,57,"Customer message: I need some assistance. Where is my refund?
+Order reference: SYN-REF-00-04",False,5.071956472999773,"{""category"": ""Refund"", ""priority"": ""High"", ""sentiment"": ""Negative"", ""recommended_action"": ""check_refund_status"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'm sorry for the wait. I'll check your refund status.""}","```json
+{
+  ""category"": ""Refund"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Negative"",
+  ""recommended_action"": ""Provide more information about the refund process."",
+  ""tool_required"": null,
+  ""escalation"": true,
+  ""ideal_response"": ""I'm sorry to hear you're having trouble with your refund. Could you please provide us with your order number so we can assist you better?""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,58,"Customer message: Please advise me. My product broke during the warranty period.
+Order reference: SYN-WAR-03-21",False,5.7592416409997895,"{""category"": ""Warranty"", ""priority"": ""High"", ""sentiment"": ""Negative"", ""recommended_action"": ""investigate_warranty_claim"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'm sorry about the problem. Let's review your warranty claim.""}","```json
+{
+  ""category"": ""Product Issue"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Negative"",
+  ""recommended_action"": ""Contact our Customer Support team for assistance."",
+  ""tool_required"": null,
+  ""escalation"": true,
+  ""ideal_response"": ""Thank you for reaching out with your concern regarding the broken product. We understand this is a critical issue and we will prioritize it immediately. Our dedicated Customer Support team is here to help resolve any issues you may be facing. Please provide us with your contact information so we can assist you as soon as possible.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,59,"Customer message: Where is my order? I would appreciate your help.
+Order reference: SYN-DEL-00-09",False,6.188807118000113,"{""category"": ""Delivery"", ""priority"": ""Medium"", ""sentiment"": ""Neutral"", ""recommended_action"": ""check_delivery_status"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'll check the latest delivery information for you.""}","```json
+{
+  ""category"": ""Delivery"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Neutral"",
+  ""recommended_action"": ""Please check your order status through our website or app."",
+  ""tool_required"": null,
+  ""escalation"": false,
+  ""ideal_response"": ""Thank you for reaching out. We're here to assist you with any questions or issues regarding your order. Please ensure you've checked your order status by visiting our website or using our mobile application. If you need further assistance, feel free to reach out.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,60,"Customer message: I need help regarding this issue: How can I reset my password?
+Order reference: Not provided",False,4.062730231000387,"{""category"": ""Account"", ""priority"": ""Low"", ""sentiment"": ""Neutral"", ""recommended_action"": ""provide_password_reset_instructions"", ""tool_required"": false, ""escalation"": false, ""ideal_response"": ""You can use the Forgot Password option on the login page.""}","```json
+{
+  ""category"": ""Account"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Neutral"",
+  ""recommended_action"": ""Contact our Customer Support team for assistance."",
+  ""tool_required"": null,
+  ""escalation"": false,
+  ""ideal_response"": ""Thank you for reaching out. We're here to help! Please provide your email address so we can reset your password.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,61,"Customer message: I have a question. Where is my order?
+Order reference: SYN-DEL-00-07",False,6.732784120999895,"{""category"": ""Delivery"", ""priority"": ""Medium"", ""sentiment"": ""Neutral"", ""recommended_action"": ""check_delivery_status"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'll check the latest delivery information for you.""}","```json
+{
+  ""category"": ""Delivery"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Neutral"",
+  ""recommended_action"": ""Please check your order status through our app or website."",
+  ""tool_required"": null,
+  ""escalation"": false,
+  ""ideal_response"": ""Thank you for reaching out. To help you with your query, please ensure you're using the correct method to access your order status. You can do this by logging into our app or website directly from the link provided below.\n\n[Link to Order Status Page]\n\nIf you continue to experience issues, feel free to reach out again.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,62,"Customer message: I would like to ask about this: How can I reset my password?
+Order reference: Not provided",False,5.290104556000188,"{""category"": ""Account"", ""priority"": ""Low"", ""sentiment"": ""Neutral"", ""recommended_action"": ""provide_password_reset_instructions"", ""tool_required"": false, ""escalation"": false, ""ideal_response"": ""You can use the Forgot Password option on the login page.""}","```json
+{
+  ""category"": ""Account"",
+  ""priority"": ""Medium"",
+  ""sentiment"": ""Neutral"",
+  ""recommended_action"": ""Please follow the instructions in the email or on our website to reset your password."",
+  ""tool_required"": null,
+  ""escalation"": false,
+  ""ideal_response"": ""Thank you for reaching out. To reset your password, please visit [our website] and click on 'Forgot Password'. Follow the prompts to set up a new password.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,63,"Customer message: Where is my order?
+Order reference: SYN-DEL-00-00",False,5.06770668199988,"{""category"": ""Delivery"", ""priority"": ""Medium"", ""sentiment"": ""Neutral"", ""recommended_action"": ""check_delivery_status"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'll check the latest delivery information for you.""}","```json
+{
+  ""category"": ""Delivery"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Negative"",
+  ""recommended_action"": ""Please check your order status in the app or website."",
+  ""tool_required"": null,
+  ""escalation"": false,
+  ""ideal_response"": ""Hello! I'm here to help you with your order. Could you please confirm if you have checked your order status in our app or website? If not, we can assist you further.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,64,"Customer message: My product broke during the warranty period. I'd appreciate a quick response.
+Order reference: SYN-WAR-03-23",False,5.513193884999964,"{""category"": ""Warranty"", ""priority"": ""High"", ""sentiment"": ""Negative"", ""recommended_action"": ""investigate_warranty_claim"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'm sorry about the problem. Let's review your warranty claim.""}","```json
+{
+  ""category"": ""Product Issue"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Negative"",
+  ""recommended_action"": ""Provide immediate assistance and expedite the process."",
+  ""tool_required"": null,
+  ""escalation"": true,
+  ""ideal_response"": ""We're sorry to hear about your issue with our product. Please rest assured that we will address this promptly. We will contact you as soon as possible to discuss the next steps.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,65,"Customer message: Support team, The product doesn't turn on.
+Order reference: SYN-PRO-01-24",False,4.72406841800057,"{""category"": ""Product Issue"", ""priority"": ""High"", ""sentiment"": ""Negative"", ""recommended_action"": ""troubleshoot_product"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'm sorry about the problem. Let's investigate the product issue.""}","```json
+{
+  ""category"": ""Product Issue"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Negative"",
+  ""recommended_action"": ""Contact our Customer Support Team for further assistance."",
+  ""tool_required"": null,
+  ""escalation"": true,
+  ""ideal_response"": ""Thank you for reaching out with your concern regarding the product not turning on. Our support team will be in touch shortly to assist you. Please provide any additional details if needed.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,66,"Customer message: I'm having an issue. The product doesn't turn on.
+Order reference: SYN-PRO-01-15",False,5.295462070999747,"{""category"": ""Product Issue"", ""priority"": ""High"", ""sentiment"": ""Negative"", ""recommended_action"": ""troubleshoot_product"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'm sorry about the problem. Let's investigate the product issue.""}","```json
+{
+  ""category"": ""Product Issue"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Negative"",
+  ""recommended_action"": ""Contact our Customer Support team for assistance."",
+  ""tool_required"": null,
+  ""escalation"": true,
+  ""ideal_response"": ""Thank you for reaching out with your concern regarding the product not turning on. We appreciate your patience as we investigate this matter. Our dedicated support team will be in touch shortly to assist you further.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,67,"Customer message: Where is my order? I need your assistance.
+Order reference: SYN-DEL-00-16",False,4.717069522000202,"{""category"": ""Delivery"", ""priority"": ""Medium"", ""sentiment"": ""Neutral"", ""recommended_action"": ""check_delivery_status"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'll check the latest delivery information for you.""}","```json
+{
+  ""category"": ""Delivery"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Negative"",
+  ""recommended_action"": ""Provide tracking information"",
+  ""tool_required"": null,
+  ""escalation"": true,
+  ""ideal_response"": ""I'm sorry to hear that you're experiencing issues with your order. To help you better, could you please provide me with your order's tracking number so we can check its status?""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,68,"Customer message: The product doesn't turn on. Could you check this for me?
+Order reference: SYN-PRO-01-14",False,5.117194669000128,"{""category"": ""Product Issue"", ""priority"": ""High"", ""sentiment"": ""Negative"", ""recommended_action"": ""troubleshoot_product"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'm sorry about the problem. Let's investigate the product issue.""}","```json
+{
+  ""category"": ""Product Issue"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Negative"",
+  ""recommended_action"": ""Contact our Customer Support team for assistance."",
+  ""tool_required"": null,
+  ""escalation"": true,
+  ""ideal_response"": ""Thank you for reaching out with your concern about the product not turning on. We will immediately investigate this issue and provide you with a resolution as soon as possible. Please allow up to 2 business days for us to contact you.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,69,"Customer message: Support team, My product broke during the warranty period.
+Order reference: SYN-WAR-03-24",False,5.030821006000224,"{""category"": ""Warranty"", ""priority"": ""High"", ""sentiment"": ""Negative"", ""recommended_action"": ""investigate_warranty_claim"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'm sorry about the problem. Let's review your warranty claim.""}","```json
+{
+  ""category"": ""Product Issue"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Negative"",
+  ""recommended_action"": ""Provide replacement or repair service as per warranty terms."",
+  ""tool_required"": null,
+  ""escalation"": true,
+  ""ideal_response"": ""Thank you for reaching out with your issue. We understand this is concerning. Please follow our warranty procedures to ensure proper resolution.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,70,"Customer message: How can I reset my password? I would appreciate your help.
+Order reference: Not provided",False,4.8068013239999345,"{""category"": ""Account"", ""priority"": ""Low"", ""sentiment"": ""Neutral"", ""recommended_action"": ""provide_password_reset_instructions"", ""tool_required"": false, ""escalation"": false, ""ideal_response"": ""You can use the Forgot Password option on the login page.""}","```json
+{
+  ""category"": ""Account"",
+  ""priority"": ""Medium"",
+  ""sentiment"": ""Neutral"",
+  ""recommended_action"": ""Please follow the steps in our Help Center to reset your password."",
+  ""tool_required"": null,
+  ""escalation"": false,
+  ""ideal_response"": ""Thank you for reaching out. To reset your password, please visit [your website] and click on 'Forgot Password'. Follow the instructions there to set up a new password.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,71,"Customer message: I need some assistance. Where is my order?
+Order reference: SYN-DEL-00-04",False,5.575013628999841,"{""category"": ""Delivery"", ""priority"": ""Medium"", ""sentiment"": ""Neutral"", ""recommended_action"": ""check_delivery_status"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'll check the latest delivery information for you.""}","```json
+{
+  ""category"": ""Delivery"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Neutral"",
+  ""recommended_action"": ""Please check your order status through our app or website."",
+  ""tool_required"": null,
+  ""escalation"": false,
+  ""ideal_response"": ""Hello! Thank you for reaching out. To assist you with your query, could you please confirm if you have checked your order status on our app or website? If not, we can guide you through the process.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,72,"Customer message: Do you offer gift wrapping? Can you look into this?
+Order reference: Not provided",False,5.06994888600002,"{""category"": ""Other"", ""priority"": ""Low"", ""sentiment"": ""Neutral"", ""recommended_action"": ""provide_general_information"", ""tool_required"": false, ""escalation"": false, ""ideal_response"": ""I'd be happy to explain our available services.""}","```json
+{
+  ""category"": ""Other"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Neutral"",
+  ""recommended_action"": ""Contact customer service for assistance."",
+  ""tool_required"": null,
+  ""escalation"": true,
+  ""ideal_response"": ""Thank you for your inquiry! Gift wrapping services are not currently offered by our platform. We recommend reaching out directly to the retailer where you purchased the item for more information on how to wrap it yourself.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,73,"Customer message: Could you please help me? The product doesn't turn on.
+Order reference: SYN-PRO-01-03",False,4.29615756199928,"{""category"": ""Product Issue"", ""priority"": ""High"", ""sentiment"": ""Negative"", ""recommended_action"": ""troubleshoot_product"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'm sorry about the problem. Let's investigate the product issue.""}","```json
+{
+  ""category"": ""Product Issue"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Negative"",
+  ""recommended_action"": ""Contact our customer service team for assistance."",
+  ""tool_required"": null,
+  ""escalation"": true,
+  ""ideal_response"": ""Thank you for reaching out. I will forward your issue to our customer service team who can assist you with troubleshooting the product's functionality.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,74,"Customer message: Hi, I ordered the wrong item. Please help me cancel.
+Order reference: SYN-CAN-01-02",False,5.272265021999374,"{""category"": ""Cancellation"", ""priority"": ""Medium"", ""sentiment"": ""Negative"", ""recommended_action"": ""check_cancellation_eligibility"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'll check your order status before advising you about cancellation.""}","```json
+{
+  ""category"": ""Refund"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Negative"",
+  ""recommended_action"": ""Contact our support team immediately to initiate the refund process."",
+  ""tool_required"": null,
+  ""escalation"": true,
+  ""ideal_response"": ""Thank you for reaching out. We understand this is a critical issue. Our support team will assist you in cancelling your order as soon as possible.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,75,"Customer message: I'm contacting support because The product doesn't turn on.
+Order reference: SYN-PRO-01-08",False,4.145895005999591,"{""category"": ""Product Issue"", ""priority"": ""High"", ""sentiment"": ""Negative"", ""recommended_action"": ""troubleshoot_product"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'm sorry about the problem. Let's investigate the product issue.""}","```json
+{
+  ""category"": ""Product Issue"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Negative"",
+  ""recommended_action"": ""Provide further details about the issue."",
+  ""tool_required"": null,
+  ""escalation"": true,
+  ""ideal_response"": ""Thank you for reaching out with your concern. We will investigate this immediately and provide you with a resolution as soon as possible.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,76,"Customer message: What payment methods do you accept? I'd appreciate a quick response.
+Order reference: Not provided",False,4.552046469000743,"{""category"": ""Payment"", ""priority"": ""Low"", ""sentiment"": ""Neutral"", ""recommended_action"": ""provide_payment_information"", ""tool_required"": false, ""escalation"": false, ""ideal_response"": ""I'd be happy to explain the available payment methods.""}","```json
+{
+  ""category"": ""Payment"",
+  ""priority"": ""Medium"",
+  ""sentiment"": ""Neutral"",
+  ""recommended_action"": ""Provide payment options immediately"",
+  ""tool_required"": null,
+  ""escalation"": false,
+  ""ideal_response"": ""Thank you for your inquiry! We accept various payment methods including credit cards, debit cards, PayPal, and Apple Pay. Please let us know if there's anything else we can assist with.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,77,"Customer message: Please advise me. Where is my refund?
+Order reference: SYN-REF-00-21",False,6.104281340999478,"{""category"": ""Refund"", ""priority"": ""High"", ""sentiment"": ""Negative"", ""recommended_action"": ""check_refund_status"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'm sorry for the wait. I'll check your refund status.""}","```json
+{
+  ""category"": ""Refund"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Negative"",
+  ""recommended_action"": ""Contact our Customer Support team immediately."",
+  ""tool_required"": null,
+  ""escalation"": true,
+  ""ideal_response"": ""Thank you for reaching out. We understand your urgency regarding the refund. Our Customer Support team will assist you promptly. Please provide us with your order number (SYN-REF-00-21) so we can expedite this process.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,78,"Customer message: I need some assistance. The product doesn't turn on.
+Order reference: SYN-PRO-01-04",False,5.434334132999538,"{""category"": ""Product Issue"", ""priority"": ""High"", ""sentiment"": ""Negative"", ""recommended_action"": ""troubleshoot_product"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'm sorry about the problem. Let's investigate the product issue.""}","```json
+{
+  ""category"": ""Product Issue"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Negative"",
+  ""recommended_action"": ""Contact our Customer Support team for further assistance."",
+  ""tool_required"": null,
+  ""escalation"": true,
+  ""ideal_response"": ""Thank you for reaching out with your concern regarding the product not turning on. We appreciate your patience as we investigate this issue. Our dedicated support team will be in touch shortly to assist you. Please provide any additional details that might help us resolve this efficiently.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,79,"Customer message: I ordered the wrong item. Please help me cancel.
+Order reference: SYN-CAN-01-00",False,5.2893267780000315,"{""category"": ""Cancellation"", ""priority"": ""Medium"", ""sentiment"": ""Negative"", ""recommended_action"": ""check_cancellation_eligibility"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'll check your order status before advising you about cancellation.""}","```json
+{
+  ""category"": ""Cancellation"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Negative"",
+  ""recommended_action"": ""Contact our support team immediately to proceed with the cancellation."",
+  ""tool_required"": null,
+  ""escalation"": true,
+  ""ideal_response"": ""Thank you for reaching out. We understand this is a critical issue. Our support team will assist you in cancelling your order as soon as possible.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,80,"Customer message: How can I reset my password? Please let me know what I should do.
+Order reference: Not provided",False,5.6234243380004045,"{""category"": ""Account"", ""priority"": ""Low"", ""sentiment"": ""Neutral"", ""recommended_action"": ""provide_password_reset_instructions"", ""tool_required"": false, ""escalation"": false, ""ideal_response"": ""You can use the Forgot Password option on the login page.""}","```json
+{
+  ""category"": ""Account"",
+  ""priority"": ""Medium"",
+  ""sentiment"": ""Neutral"",
+  ""recommended_action"": ""Contact our Customer Support team for assistance."",
+  ""tool_required"": null,
+  ""escalation"": false,
+  ""ideal_response"": ""Thank you for reaching out! To reset your password, please follow these steps:\n1. Go to [our website] and click on 'Forgot Password'.\n2. Enter your email address associated with your account.\n3. Follow the instructions to reset your password.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,81,"Customer message: Can you help me with this? I ordered the wrong item. Please help me cancel.
+Order reference: SYN-CAN-01-17",False,5.247072221999588,"{""category"": ""Cancellation"", ""priority"": ""Medium"", ""sentiment"": ""Negative"", ""recommended_action"": ""check_cancellation_eligibility"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'll check your order status before advising you about cancellation.""}","```json
+{
+  ""category"": ""Refund"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Negative"",
+  ""recommended_action"": ""Contact our support team immediately."",
+  ""tool_required"": null,
+  ""escalation"": true,
+  ""ideal_response"": ""Thank you for reaching out. We understand your situation. To proceed, please provide us with your order confirmation number (SYN-CAN-01-17) so we can initiate the cancellation process.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,82,"Customer message: I need some assistance. My product broke during the warranty period.
+Order reference: SYN-WAR-03-04",False,5.8867857240002195,"{""category"": ""Warranty"", ""priority"": ""High"", ""sentiment"": ""Negative"", ""recommended_action"": ""investigate_warranty_claim"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'm sorry about the problem. Let's review your warranty claim.""}","```json
+{
+  ""category"": ""Product Issue"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Negative"",
+  ""recommended_action"": ""Contact our Customer Support team for further assistance."",
+  ""tool_required"": null,
+  ""escalation"": true,
+  ""ideal_response"": ""Thank you for reaching out with your concern. We understand this is a critical issue as it falls under the warranty period. Please provide us with your order reference so we can expedite the process of getting replacement parts. Our dedicated support team will be in touch shortly.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,83,"Customer message: I'm contacting support because How can I reset my password?
+Order reference: Not provided",False,5.6849037460006,"{""category"": ""Account"", ""priority"": ""Low"", ""sentiment"": ""Neutral"", ""recommended_action"": ""provide_password_reset_instructions"", ""tool_required"": false, ""escalation"": false, ""ideal_response"": ""You can use the Forgot Password option on the login page.""}","```json
+{
+  ""category"": ""Account"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Neutral"",
+  ""recommended_action"": ""Please follow the steps in our help center to reset your password."",
+  ""tool_required"": null,
+  ""escalation"": false,
+  ""ideal_response"": ""Hello! Thank you for reaching out. To reset your password, please visit [our website] and click on 'Forgot Password'. Follow the instructions there to set up a new one. If you need further assistance, feel free to reach out again.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,84,"Customer message: Where is my order? Please help me.
+Order reference: SYN-DEL-00-05",False,6.019721517000107,"{""category"": ""Delivery"", ""priority"": ""Medium"", ""sentiment"": ""Neutral"", ""recommended_action"": ""check_delivery_status"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'll check the latest delivery information for you.""}","```json
+{
+  ""category"": ""Delivery"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Negative"",
+  ""recommended_action"": ""Contact our customer service team immediately."",
+  ""tool_required"": null,
+  ""escalation"": true,
+  ""ideal_response"": ""Thank you for reaching out. We're currently working on your order and will provide updates as soon as we have more information. In the meantime, please contact our customer service team at [customer_service_email] or call us at [customer_service_phone].""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,85,"Customer message: My product broke during the warranty period. Please let me know what I should do.
+Order reference: SYN-WAR-03-12",False,9.889986658999987,"{""category"": ""Warranty"", ""priority"": ""High"", ""sentiment"": ""Negative"", ""recommended_action"": ""investigate_warranty_claim"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'm sorry about the problem. Let's review your warranty claim.""}","```json
+{
+  ""category"": ""Product Issue"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Negative"",
+  ""recommended_action"": ""Contact our Customer Support team for assistance."",
+  ""tool_required"": null,
+  ""escalation"": true,
+  ""ideal_response"": ""Thank you for reaching out with your issue. We understand this is concerning. To proceed, please follow these steps:\n\n1. Log in to your account on our website.\n2. Navigate to the 'My Orders' section.\n3. Locate the order related to your broken product.\n4. Click on the 'View Order Details' option.\n5. In the 'Warranty Information' tab, review the terms of your warranty agreement.\n6. If applicable, contact our Customer Support team at [support email] or [support phone number].\n7. Provide us with any additional information as requested by our support team.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,86,"Customer message: Could you please help me? What payment methods do you accept?
+Order reference: Not provided",False,5.039865788000498,"{""category"": ""Payment"", ""priority"": ""Low"", ""sentiment"": ""Neutral"", ""recommended_action"": ""provide_payment_information"", ""tool_required"": false, ""escalation"": false, ""ideal_response"": ""I'd be happy to explain the available payment methods.""}","```json
+{
+  ""category"": ""Payment"",
+  ""priority"": ""Low"",
+  ""sentiment"": ""Neutral"",
+  ""recommended_action"": ""Provide more information about your issue."",
+  ""tool_required"": null,
+  ""escalation"": false,
+  ""ideal_response"": ""Hello! Thank you for reaching out. To assist you better, could you please provide some additional information such as your name, email address, and the date of purchase? This will allow us to understand your situation better.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,87,"Customer message: Can you help me with this? Where is my refund?
+Order reference: SYN-REF-00-17",False,3.7938401350002096,"{""category"": ""Refund"", ""priority"": ""High"", ""sentiment"": ""Negative"", ""recommended_action"": ""check_refund_status"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'm sorry for the wait. I'll check your refund status.""}","```json
+{
+  ""category"": ""Refund"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Negative"",
+  ""recommended_action"": ""Provide assistance in processing the refund."",
+  ""tool_required"": null,
+  ""escalation"": true,
+  ""ideal_response"": ""I'm here to assist you. Please provide your order reference so we can process your refund.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,88,"Customer message: What payment methods do you accept? I need your assistance.
+Order reference: Not provided",False,5.699631605999457,"{""category"": ""Payment"", ""priority"": ""Low"", ""sentiment"": ""Neutral"", ""recommended_action"": ""provide_payment_information"", ""tool_required"": false, ""escalation"": false, ""ideal_response"": ""I'd be happy to explain the available payment methods.""}","```json
+{
+  ""category"": ""Payment"",
+  ""priority"": ""Low"",
+  ""sentiment"": ""Neutral"",
+  ""recommended_action"": ""Provide more detailed information about the issue."",
+  ""tool_required"": null,
+  ""escalation"": false,
+  ""ideal_response"": ""Hello! Thank you for reaching out. We accept various payment methods such as credit cards, debit cards, PayPal, and Apple Pay. If you require assistance with any of these options, please let us know.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,89,"Customer message: The product doesn't turn on. I would appreciate your help.
+Order reference: SYN-PRO-01-09",False,4.439307335000194,"{""category"": ""Product Issue"", ""priority"": ""High"", ""sentiment"": ""Negative"", ""recommended_action"": ""troubleshoot_product"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'm sorry about the problem. Let's investigate the product issue.""}","```json
+{
+  ""category"": ""Product Issue"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Negative"",
+  ""recommended_action"": ""Contact our Customer Support Team for assistance."",
+  ""tool_required"": null,
+  ""escalation"": true,
+  ""ideal_response"": ""Thank you for reaching out with your issue. We're here to help! Please provide us with more details about the problem so we can assist you better.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,90,"Customer message: I have a question. Do you offer gift wrapping?
+Order reference: Not provided",False,4.145618231000299,"{""category"": ""Other"", ""priority"": ""Low"", ""sentiment"": ""Neutral"", ""recommended_action"": ""provide_general_information"", ""tool_required"": false, ""escalation"": false, ""ideal_response"": ""I'd be happy to explain our available services.""}","```json
+{
+  ""category"": ""Other"",
+  ""priority"": ""Low"",
+  ""sentiment"": ""Neutral"",
+  ""recommended_action"": ""Provide gift wrapping service if applicable."",
+  ""tool_required"": null,
+  ""escalation"": false,
+  ""ideal_response"": ""Hello! We do not currently offer gift wrapping services. Is there anything else we can assist with?""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,91,"Customer message: I need help regarding this issue: My product broke during the warranty period.
+Order reference: SYN-WAR-03-22",False,5.96850221800014,"{""category"": ""Warranty"", ""priority"": ""High"", ""sentiment"": ""Negative"", ""recommended_action"": ""investigate_warranty_claim"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'm sorry about the problem. Let's review your warranty claim.""}","```json
+{
+  ""category"": ""Product Issue"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Negative"",
+  ""recommended_action"": ""Contact our Customer Support team for assistance."",
+  ""tool_required"": null,
+  ""escalation"": true,
+  ""ideal_response"": ""Thank you for reaching out with your concern. We understand how frustrating it can be when products break during the warranty period. Please provide us with more details about the issue so we can assist you better. Our dedicated Customer Support team will get back to you shortly.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,92,"Customer message: I need some assistance. What payment methods do you accept?
+Order reference: Not provided",False,4.836052344000564,"{""category"": ""Payment"", ""priority"": ""Low"", ""sentiment"": ""Neutral"", ""recommended_action"": ""provide_payment_information"", ""tool_required"": false, ""escalation"": false, ""ideal_response"": ""I'd be happy to explain the available payment methods.""}","```json
+{
+  ""category"": ""Payment"",
+  ""priority"": ""Low"",
+  ""sentiment"": ""Neutral"",
+  ""recommended_action"": ""Provide information on accepted payment methods."",
+  ""tool_required"": null,
+  ""escalation"": false,
+  ""ideal_response"": ""Hello! Thank you for reaching out. We currently accept various payment methods such as credit cards, debit cards, PayPal, and Apple Pay. Please let us know if there's anything else we can assist with.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,93,"Customer message: Hi, Where is my refund?
+Order reference: SYN-REF-00-02",False,6.130348122000214,"{""category"": ""Refund"", ""priority"": ""High"", ""sentiment"": ""Negative"", ""recommended_action"": ""check_refund_status"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'm sorry for the wait. I'll check your refund status.""}","```json
+{
+  ""category"": ""Refund"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Negative"",
+  ""recommended_action"": ""Provide the refund within the specified timeframe."",
+  ""tool_required"": null,
+  ""escalation"": true,
+  ""ideal_response"": ""Hello! I'm sorry to hear you're experiencing issues with your refund. Please allow up to [refund processing time] days for us to process your request. If this period doesn't resolve the issue, please let me know so we can escalate it further.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,94,"Customer message: Do you offer gift wrapping? I would appreciate your help.
+Order reference: Not provided",False,4.320866809000108,"{""category"": ""Other"", ""priority"": ""Low"", ""sentiment"": ""Neutral"", ""recommended_action"": ""provide_general_information"", ""tool_required"": false, ""escalation"": false, ""ideal_response"": ""I'd be happy to explain our available services.""}","```json
+{
+  ""category"": ""Other"",
+  ""priority"": ""Low"",
+  ""sentiment"": ""Neutral"",
+  ""recommended_action"": ""Contact Customer Support for Gift Wrapping Service"",
+  ""tool_required"": null,
+  ""escalation"": false,
+  ""ideal_response"": ""Thank you for reaching out! We do not currently offer gift wrapping services. Please let us know if there's anything else we can assist with.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,95,"Customer message: I would like to ask about this: What payment methods do you accept?
+Order reference: Not provided",False,4.824944916000277,"{""category"": ""Payment"", ""priority"": ""Low"", ""sentiment"": ""Neutral"", ""recommended_action"": ""provide_payment_information"", ""tool_required"": false, ""escalation"": false, ""ideal_response"": ""I'd be happy to explain the available payment methods.""}","```json
+{
+  ""category"": ""Payment"",
+  ""priority"": ""Low"",
+  ""sentiment"": ""Neutral"",
+  ""recommended_action"": ""Provide information on accepted payment methods."",
+  ""tool_required"": null,
+  ""escalation"": false,
+  ""ideal_response"": ""Thank you for your inquiry. We currently accept various payment methods such as credit cards, debit cards, PayPal, and Apple Pay. Please let us know if you have any questions.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,96,"Customer message: My product broke during the warranty period. Thank you for looking into this.
+Order reference: SYN-WAR-03-18",False,4.50624859599975,"{""category"": ""Warranty"", ""priority"": ""High"", ""sentiment"": ""Negative"", ""recommended_action"": ""investigate_warranty_claim"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'm sorry about the problem. Let's review your warranty claim.""}","```json
+{
+  ""category"": ""Product Issue"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Negative"",
+  ""recommended_action"": ""Provide further details on how to proceed with warranty claims."",
+  ""tool_required"": null,
+  ""escalation"": true,
+  ""ideal_response"": ""Thank you for reaching out regarding your issue. We will assist you in resolving it as soon as possible.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,97,"Customer message: I ordered the wrong item. Please help me cancel. I would appreciate your help.
+Order reference: SYN-CAN-01-09",False,4.415995766999913,"{""category"": ""Cancellation"", ""priority"": ""Medium"", ""sentiment"": ""Negative"", ""recommended_action"": ""check_cancellation_eligibility"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'll check your order status before advising you about cancellation.""}","```json
+{
+  ""category"": ""Cancellation"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Negative"",
+  ""recommended_action"": ""Contact our support team immediately to proceed with the cancellation."",
+  ""tool_required"": null,
+  ""escalation"": true,
+  ""ideal_response"": ""Thank you for reaching out. We understand this is a critical issue. Our support team will assist you in cancelling the incorrect item as soon as possible.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,98,"Customer message: The product doesn't turn on. I need your assistance.
+Order reference: SYN-PRO-01-16",False,4.904975385999933,"{""category"": ""Product Issue"", ""priority"": ""High"", ""sentiment"": ""Negative"", ""recommended_action"": ""troubleshoot_product"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'm sorry about the problem. Let's investigate the product issue.""}","```json
+{
+  ""category"": ""Product Issue"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Negative"",
+  ""recommended_action"": ""Contact our Customer Support Team for further assistance."",
+  ""tool_required"": null,
+  ""escalation"": true,
+  ""ideal_response"": ""Thank you for reaching out with your issue. We appreciate your patience as we investigate this matter. Our team will be in touch shortly to assist you.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,99,"Customer message: Can you help me with this? How can I reset my password?
+Order reference: Not provided",False,5.577250829999684,"{""category"": ""Account"", ""priority"": ""Low"", ""sentiment"": ""Neutral"", ""recommended_action"": ""provide_password_reset_instructions"", ""tool_required"": false, ""escalation"": false, ""ideal_response"": ""You can use the Forgot Password option on the login page.""}","```json
+{
+  ""category"": ""Account"",
+  ""priority"": ""Medium"",
+  ""sentiment"": ""Neutral"",
+  ""recommended_action"": ""Please follow the steps in our account recovery guide."",
+  ""tool_required"": null,
+  ""escalation"": false,
+  ""ideal_response"": ""Hello! Thank you for reaching out. To reset your password, please visit [our website] and click on 'Forgot Password'. Follow the instructions there to set up a new password. If you need further assistance, feel free to reach out again.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,100,"Customer message: I ordered the wrong item. Please help me cancel. Can you look into this?
+Order reference: SYN-CAN-01-06",False,4.233468819999871,"{""category"": ""Cancellation"", ""priority"": ""Medium"", ""sentiment"": ""Negative"", ""recommended_action"": ""check_cancellation_eligibility"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'll check your order status before advising you about cancellation.""}","```json
+{
+  ""category"": ""Cancellation"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Negative"",
+  ""recommended_action"": ""Contact our support team immediately to proceed with the cancellation."",
+  ""tool_required"": null,
+  ""escalation"": true,
+  ""ideal_response"": ""Thank you for reaching out. We understand your situation and will assist you in cancelling the incorrect item as soon as possible.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,101,"Customer message: Where is my order? I'd appreciate a quick response.
+Order reference: SYN-DEL-00-23",False,4.937562430000071,"{""category"": ""Delivery"", ""priority"": ""Medium"", ""sentiment"": ""Neutral"", ""recommended_action"": ""check_delivery_status"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'll check the latest delivery information for you.""}","```json
+{
+  ""category"": ""Delivery"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Neutral"",
+  ""recommended_action"": ""Provide estimated delivery time"",
+  ""tool_required"": null,
+  ""escalation"": false,
+  ""ideal_response"": ""We're currently tracking your order and will update you as soon as we have more information. Please keep us updated on any changes in your shipping status.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,102,"Customer message: I have a question. The product doesn't turn on.
+Order reference: SYN-PRO-01-07",False,4.741828613000507,"{""category"": ""Product Issue"", ""priority"": ""High"", ""sentiment"": ""Negative"", ""recommended_action"": ""troubleshoot_product"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'm sorry about the problem. Let's investigate the product issue.""}","```json
+{
+  ""category"": ""Product Issue"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Negative"",
+  ""recommended_action"": ""Contact our Customer Support team for assistance."",
+  ""tool_required"": null,
+  ""escalation"": true,
+  ""ideal_response"": ""Thank you for reaching out with your concern about the product not turning on. We appreciate your patience as we investigate this issue. Our dedicated support team will be in touch shortly to assist you further.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,103,"Customer message: Do you offer gift wrapping? Could you check this for me?
+Order reference: Not provided",False,4.732020323999677,"{""category"": ""Other"", ""priority"": ""Low"", ""sentiment"": ""Neutral"", ""recommended_action"": ""provide_general_information"", ""tool_required"": false, ""escalation"": false, ""ideal_response"": ""I'd be happy to explain our available services.""}","```json
+{
+  ""category"": ""Other"",
+  ""priority"": ""Low"",
+  ""sentiment"": ""Neutral"",
+  ""recommended_action"": ""Contact customer service for assistance."",
+  ""tool_required"": null,
+  ""escalation"": false,
+  ""ideal_response"": ""Thank you for your inquiry! We do not currently offer gift wrapping services. I will forward your request to our customer service team who can assist with any additional needs you may have.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,104,"Customer message: My product broke during the warranty period. Could you check this for me?
+Order reference: SYN-WAR-03-14",False,4.909085065999534,"{""category"": ""Warranty"", ""priority"": ""High"", ""sentiment"": ""Negative"", ""recommended_action"": ""investigate_warranty_claim"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'm sorry about the problem. Let's review your warranty claim.""}","```json
+{
+  ""category"": ""Product Issue"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Negative"",
+  ""recommended_action"": ""Contact our Customer Support team for assistance."",
+  ""tool_required"": null,
+  ""escalation"": true,
+  ""ideal_response"": ""Thank you for reaching out with your concern regarding the issue with your product. We will investigate it immediately and provide you with a resolution as soon as possible.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,105,"Customer message: Hello, Where is my order?
+Order reference: SYN-DEL-00-01",False,4.63037817500026,"{""category"": ""Delivery"", ""priority"": ""Medium"", ""sentiment"": ""Neutral"", ""recommended_action"": ""check_delivery_status"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'll check the latest delivery information for you.""}","```json
+{
+  ""category"": ""Delivery"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Negative"",
+  ""recommended_action"": ""Please check your order status in our app or website."",
+  ""tool_required"": null,
+  ""escalation"": false,
+  ""ideal_response"": ""Hello! I'm here to help you with your order. Please check your order status in our app or website. If you need further assistance, feel free to reach out.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,106,"Customer message: Hello, How can I reset my password?
+Order reference: Not provided",False,5.078986030000124,"{""category"": ""Account"", ""priority"": ""Low"", ""sentiment"": ""Neutral"", ""recommended_action"": ""provide_password_reset_instructions"", ""tool_required"": false, ""escalation"": false, ""ideal_response"": ""You can use the Forgot Password option on the login page.""}","```json
+{
+  ""category"": ""Account"",
+  ""priority"": ""Low"",
+  ""sentiment"": ""Neutral"",
+  ""recommended_action"": ""Please follow the instructions in the email or on our website to reset your password."",
+  ""tool_required"": null,
+  ""escalation"": false,
+  ""ideal_response"": ""Hello! If you need help resetting your password, please check your email or visit our website for the steps to do so.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,107,"Customer message: I need help regarding this issue: Where is my refund?
+Order reference: SYN-REF-00-22",False,4.204135562999909,"{""category"": ""Refund"", ""priority"": ""High"", ""sentiment"": ""Negative"", ""recommended_action"": ""check_refund_status"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'm sorry for the wait. I'll check your refund status.""}","```json
+{
+  ""category"": ""Refund"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Negative"",
+  ""recommended_action"": ""Provide assistance in processing the refund."",
+  ""tool_required"": null,
+  ""escalation"": true,
+  ""ideal_response"": ""I'm here to assist you with your refund request. Please provide us with your account number so we can initiate the process.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,108,"Customer message: I have a question. How can I reset my password?
+Order reference: Not provided",False,4.775632598999437,"{""category"": ""Account"", ""priority"": ""Low"", ""sentiment"": ""Neutral"", ""recommended_action"": ""provide_password_reset_instructions"", ""tool_required"": false, ""escalation"": false, ""ideal_response"": ""You can use the Forgot Password option on the login page.""}","```json
+{
+  ""category"": ""Account"",
+  ""priority"": ""Low"",
+  ""sentiment"": ""Neutral"",
+  ""recommended_action"": ""Please follow the instructions on our website to reset your password."",
+  ""tool_required"": null,
+  ""escalation"": false,
+  ""ideal_response"": ""Thank you for reaching out. To reset your password, please visit [your account page] and click on 'Forgot Password'. Follow the prompts to set up a new password.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,109,"Customer message: Where is my refund? I would appreciate your help.
+Order reference: SYN-REF-00-09",False,4.871942000999297,"{""category"": ""Refund"", ""priority"": ""High"", ""sentiment"": ""Negative"", ""recommended_action"": ""check_refund_status"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'm sorry for the wait. I'll check your refund status.""}","```json
+{
+  ""category"": ""Refund"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Negative"",
+  ""recommended_action"": ""Provide assistance with the refund process."",
+  ""tool_required"": null,
+  ""escalation"": true,
+  ""ideal_response"": ""I'm sorry to hear you're experiencing this issue. Please allow me to assist you in resolving it as soon as possible.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,110,"Customer message: How can I reset my password? I need your assistance.
+Order reference: Not provided",False,5.183815166999921,"{""category"": ""Account"", ""priority"": ""Low"", ""sentiment"": ""Neutral"", ""recommended_action"": ""provide_password_reset_instructions"", ""tool_required"": false, ""escalation"": false, ""ideal_response"": ""You can use the Forgot Password option on the login page.""}","```json
+{
+  ""category"": ""Account"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Neutral"",
+  ""recommended_action"": ""Please follow the steps in our help center to reset your password."",
+  ""tool_required"": null,
+  ""escalation"": false,
+  ""ideal_response"": ""Hello! To reset your password, please visit our help center at [help center URL] and follow the instructions provided there. If you encounter any issues, feel free to reach out to our support team.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,111,"Customer message: Good day! Where is my refund?
+Order reference: SYN-REF-00-10",False,5.661336825000035,"{""category"": ""Refund"", ""priority"": ""High"", ""sentiment"": ""Negative"", ""recommended_action"": ""check_refund_status"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'm sorry for the wait. I'll check your refund status.""}","```json
+{
+  ""category"": ""Refund"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Negative"",
+  ""recommended_action"": ""Provide a refund within 24 hours"",
+  ""tool_required"": null,
+  ""escalation"": true,
+  ""ideal_response"": ""Thank you for reaching out. We're currently processing your refund request. Please allow up to 3 business days for it to be processed. If there's any issue with the process, we'll contact you as soon as possible.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,112,"Customer message: I wanted to report that How can I reset my password?
+Order reference: Not provided",False,5.924453874000392,"{""category"": ""Account"", ""priority"": ""Low"", ""sentiment"": ""Neutral"", ""recommended_action"": ""provide_password_reset_instructions"", ""tool_required"": false, ""escalation"": false, ""ideal_response"": ""You can use the Forgot Password option on the login page.""}","```json
+{
+  ""category"": ""Account"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Neutral"",
+  ""recommended_action"": ""Contact our Customer Support team for assistance."",
+  ""tool_required"": null,
+  ""escalation"": false,
+  ""ideal_response"": ""Hello! Thank you for reaching out. To reset your password, please follow these steps:\n1. Go to [our website] and click on 'Forgot Password'.\n2. Enter your email address associated with your account.\n3. Follow the instructions to reset your password.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,113,"Customer message: How can I reset my password? Thank you for looking into this.
+Order reference: Not provided",False,4.824126313999841,"{""category"": ""Account"", ""priority"": ""Low"", ""sentiment"": ""Neutral"", ""recommended_action"": ""provide_password_reset_instructions"", ""tool_required"": false, ""escalation"": false, ""ideal_response"": ""You can use the Forgot Password option on the login page.""}","```json
+{
+  ""category"": ""Account"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Neutral"",
+  ""recommended_action"": ""Please follow the steps in our help center to reset your password."",
+  ""tool_required"": null,
+  ""escalation"": false,
+  ""ideal_response"": ""Thank you for reaching out. To reset your password, please visit [our website] and click on 'Forgot Password'. Follow the instructions there to set up a new password.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,114,"Customer message: Do you offer gift wrapping? I'd appreciate a quick response.
+Order reference: Not provided",False,4.758296918999804,"{""category"": ""Other"", ""priority"": ""Low"", ""sentiment"": ""Neutral"", ""recommended_action"": ""provide_general_information"", ""tool_required"": false, ""escalation"": false, ""ideal_response"": ""I'd be happy to explain our available services.""}","```json
+{
+  ""category"": ""Other"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Neutral"",
+  ""recommended_action"": ""Contact our Gift Wrapping service if interested."",
+  ""tool_required"": null,
+  ""escalation"": false,
+  ""ideal_response"": ""Thank you for your interest in gift wrapping! Please let us know if you're interested by providing your order reference.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,115,"Customer message: I need some assistance. I ordered the wrong item. Please help me cancel.
+Order reference: SYN-CAN-01-04",False,7.771385117999671,"{""category"": ""Cancellation"", ""priority"": ""Medium"", ""sentiment"": ""Negative"", ""recommended_action"": ""check_cancellation_eligibility"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'll check your order status before advising you about cancellation.""}","```json
+{
+  ""category"": ""Refund"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Negative"",
+  ""recommended_action"": ""Contact our support team immediately to proceed with the cancellation."",
+  ""tool_required"": null,
+  ""escalation"": true,
+  ""ideal_response"": ""Thank you for reaching out. We understand your situation. To assist you in cancelling the incorrect item, please follow these steps:\n\n1. Log into your account on our website.\n2. Navigate to the 'My Orders' section.\n3. Locate the order related to the wrong item.\n4. Click on the 'Cancel Order' option.\n5. Follow any additional prompts provided by the system.\n6. Once cancelled, we will process a refund as per your preference.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,116,"Customer message: Support team, I ordered the wrong item. Please help me cancel.
+Order reference: SYN-CAN-01-24",False,5.120393442999557,"{""category"": ""Cancellation"", ""priority"": ""Medium"", ""sentiment"": ""Negative"", ""recommended_action"": ""check_cancellation_eligibility"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'll check your order status before advising you about cancellation.""}","```json
+{
+  ""category"": ""Product Issue"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Negative"",
+  ""recommended_action"": ""Contact our support team immediately to proceed with the cancellation."",
+  ""tool_required"": null,
+  ""escalation"": true,
+  ""ideal_response"": ""Thank you for reaching out. We understand your situation. Our support team will assist you in cancelling the incorrect item as soon as possible.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,117,"Customer message: I'm having an issue. My product broke during the warranty period.
+Order reference: SYN-WAR-03-15",False,4.627252565999697,"{""category"": ""Warranty"", ""priority"": ""High"", ""sentiment"": ""Negative"", ""recommended_action"": ""investigate_warranty_claim"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'm sorry about the problem. Let's review your warranty claim.""}","```json
+{
+  ""category"": ""Product Issue"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Negative"",
+  ""recommended_action"": ""Contact our Customer Support team for assistance."",
+  ""tool_required"": null,
+  ""escalation"": true,
+  ""ideal_response"": ""Thank you for reaching out with your concern. We understand this is a distressing situation. Please provide us with more details about the issue so we can expedite the resolution process.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,118,"Customer message: Hello, Where is my refund?
+Order reference: SYN-REF-00-01",False,5.643147739000597,"{""category"": ""Refund"", ""priority"": ""High"", ""sentiment"": ""Negative"", ""recommended_action"": ""check_refund_status"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'm sorry for the wait. I'll check your refund status.""}","```json
+{
+  ""category"": ""Refund"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Negative"",
+  ""recommended_action"": ""Provide a refund within 3 business days."",
+  ""tool_required"": null,
+  ""escalation"": true,
+  ""ideal_response"": ""Hello, thank you for reaching out. We're currently working on processing your refund. Please allow up to 3 business days for it to be processed. If there's any issue with this process, please let us know.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,119,"Customer message: The product doesn't turn on. Please let me know what I should do.
+Order reference: SYN-PRO-01-12",False,5.042467262999708,"{""category"": ""Product Issue"", ""priority"": ""High"", ""sentiment"": ""Negative"", ""recommended_action"": ""troubleshoot_product"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'm sorry about the problem. Let's investigate the product issue.""}","```json
+{
+  ""category"": ""Product Issue"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Negative"",
+  ""recommended_action"": ""Contact our customer service team for assistance."",
+  ""tool_required"": null,
+  ""escalation"": true,
+  ""ideal_response"": ""Thank you for reaching out with your concern about the product not turning on. We appreciate your patience as we investigate this issue. Our customer service team will be in touch shortly to assist you further.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,120,"Customer message: Good day! How can I reset my password?
+Order reference: Not provided",False,5.588944804999301,"{""category"": ""Account"", ""priority"": ""Low"", ""sentiment"": ""Neutral"", ""recommended_action"": ""provide_password_reset_instructions"", ""tool_required"": false, ""escalation"": false, ""ideal_response"": ""You can use the Forgot Password option on the login page.""}","```json
+{
+  ""category"": ""Account"",
+  ""priority"": ""Medium"",
+  ""sentiment"": ""Neutral"",
+  ""recommended_action"": ""Please follow the instructions in the email or on our website to reset your password."",
+  ""tool_required"": null,
+  ""escalation"": false,
+  ""ideal_response"": ""Hello! Thank you for reaching out. To reset your password, please visit [our website] and click on 'Forgot Password'. Follow the prompts to set up a new password. If you need further assistance, feel free to reach out again.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,121,"Customer message: Support team, Do you offer gift wrapping?
+Order reference: Not provided",False,5.287330923000809,"{""category"": ""Other"", ""priority"": ""Low"", ""sentiment"": ""Neutral"", ""recommended_action"": ""provide_general_information"", ""tool_required"": false, ""escalation"": false, ""ideal_response"": ""I'd be happy to explain our available services.""}","```json
+{
+  ""category"": ""Other"",
+  ""priority"": ""Low"",
+  ""sentiment"": ""Neutral"",
+  ""recommended_action"": ""Provide gift wrap service if applicable."",
+  ""tool_required"": null,
+  ""escalation"": false,
+  ""ideal_response"": ""Hello! We're here to help with any questions you might have. Gift wrapping services are not currently offered by our platform. Is there anything else we can assist you with?""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,122,"Customer message: Please advise me. The product doesn't turn on.
+Order reference: SYN-PRO-01-21",False,4.777731415000744,"{""category"": ""Product Issue"", ""priority"": ""High"", ""sentiment"": ""Negative"", ""recommended_action"": ""troubleshoot_product"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'm sorry about the problem. Let's investigate the product issue.""}","```json
+{
+  ""category"": ""Product Issue"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Negative"",
+  ""recommended_action"": ""Contact our Customer Support Team for assistance."",
+  ""tool_required"": null,
+  ""escalation"": true,
+  ""ideal_response"": ""Thank you for reaching out with your concern regarding the non-functionality of the product. We appreciate your patience as we investigate this issue. Our team will be in touch shortly to assist you further.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,123,"Customer message: Hi, The product doesn't turn on.
+Order reference: SYN-PRO-01-02",False,5.487059672000214,"{""category"": ""Product Issue"", ""priority"": ""High"", ""sentiment"": ""Negative"", ""recommended_action"": ""troubleshoot_product"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'm sorry about the problem. Let's investigate the product issue.""}","```json
+{
+  ""category"": ""Product Issue"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Negative"",
+  ""recommended_action"": ""Contact our Customer Support team for assistance."",
+  ""tool_required"": null,
+  ""escalation"": true,
+  ""ideal_response"": ""Thank you for reaching out with your concern about the product not turning on. We appreciate your patience as we investigate this issue. Our dedicated support team will be in touch shortly to assist you further.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,124,"Customer message: How can I reset my password?
+Order reference: Not provided",False,5.963077450000128,"{""category"": ""Account"", ""priority"": ""Low"", ""sentiment"": ""Neutral"", ""recommended_action"": ""provide_password_reset_instructions"", ""tool_required"": false, ""escalation"": false, ""ideal_response"": ""You can use the Forgot Password option on the login page.""}","```json
+{
+  ""category"": ""Account"",
+  ""priority"": ""Low"",
+  ""sentiment"": ""Neutral"",
+  ""recommended_action"": ""Please check your email for instructions on how to reset your password."",
+  ""tool_required"": null,
+  ""escalation"": false,
+  ""ideal_response"": ""Thank you for reaching out. To reset your password, please follow these steps:\n1. Check your inbox for a confirmation email.\n2. Click on the link in the email to access the password reset process.\n3. Follow the prompts to set a new password.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,125,"Customer message: Hi, Do you offer gift wrapping?
+Order reference: Not provided",False,3.8111435539995,"{""category"": ""Other"", ""priority"": ""Low"", ""sentiment"": ""Neutral"", ""recommended_action"": ""provide_general_information"", ""tool_required"": false, ""escalation"": false, ""ideal_response"": ""I'd be happy to explain our available services.""}","```json
+{
+  ""category"": ""Other"",
+  ""priority"": ""Low"",
+  ""sentiment"": ""Neutral"",
+  ""recommended_action"": ""Provide gift wrap service if applicable."",
+  ""tool_required"": null,
+  ""escalation"": false,
+  ""ideal_response"": ""Hello! We do not currently offer gift wrapping services. Is there anything else we can assist with?""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,126,"Customer message: I would like to ask about this: Where is my refund?
+Order reference: SYN-REF-00-13",False,5.693080817999544,"{""category"": ""Refund"", ""priority"": ""High"", ""sentiment"": ""Negative"", ""recommended_action"": ""check_refund_status"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'm sorry for the wait. I'll check your refund status.""}","```json
+{
+  ""category"": ""Refund"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Negative"",
+  ""recommended_action"": ""Provide assistance in tracking the refund process."",
+  ""tool_required"": null,
+  ""escalation"": true,
+  ""ideal_response"": ""Thank you for reaching out. We're currently working on your refund request. Please allow us a few moments as we navigate through the system. Once it's processed, we'll notify you via email with further instructions.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,127,"Customer message: Hello, My product broke during the warranty period.
+Order reference: SYN-WAR-03-01",False,4.988073950999933,"{""category"": ""Warranty"", ""priority"": ""High"", ""sentiment"": ""Negative"", ""recommended_action"": ""investigate_warranty_claim"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'm sorry about the problem. Let's review your warranty claim.""}","```json
+{
+  ""category"": ""Product Issue"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Negative"",
+  ""recommended_action"": ""Contact our Customer Support team for assistance."",
+  ""tool_required"": null,
+  ""escalation"": true,
+  ""ideal_response"": ""Thank you for reaching out with your issue. We understand this is concerning. Please provide us with more details about the product and its condition so we can assist you better. Our dedicated Customer Support team will be in touch shortly.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,128,"Customer message: Hello, What payment methods do you accept?
+Order reference: Not provided",False,5.310350093000125,"{""category"": ""Payment"", ""priority"": ""Low"", ""sentiment"": ""Neutral"", ""recommended_action"": ""provide_payment_information"", ""tool_required"": false, ""escalation"": false, ""ideal_response"": ""I'd be happy to explain the available payment methods.""}","```json
+{
+  ""category"": ""Payment"",
+  ""priority"": ""Low"",
+  ""sentiment"": ""Neutral"",
+  ""recommended_action"": ""Provide more detailed options based on common accepted methods."",
+  ""tool_required"": null,
+  ""escalation"": false,
+  ""ideal_response"": ""Hello! We currently accept various payment methods such as credit/debit cards, PayPal, and Apple Pay. Please let us know if there's anything else we can assist with.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,129,"Customer message: I need some assistance. Do you offer gift wrapping?
+Order reference: Not provided",False,4.063894404000166,"{""category"": ""Other"", ""priority"": ""Low"", ""sentiment"": ""Neutral"", ""recommended_action"": ""provide_general_information"", ""tool_required"": false, ""escalation"": false, ""ideal_response"": ""I'd be happy to explain our available services.""}","```json
+{
+  ""category"": ""Other"",
+  ""priority"": ""Low"",
+  ""sentiment"": ""Neutral"",
+  ""recommended_action"": ""Please provide more details about your issue."",
+  ""tool_required"": null,
+  ""escalation"": false,
+  ""ideal_response"": ""I'm sorry, but we don't currently offer gift wrapping services. Is there anything else I can assist you with?""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,130,"Customer message: What payment methods do you accept? Thank you for looking into this.
+Order reference: Not provided",False,4.8727258099997925,"{""category"": ""Payment"", ""priority"": ""Low"", ""sentiment"": ""Neutral"", ""recommended_action"": ""provide_payment_information"", ""tool_required"": false, ""escalation"": false, ""ideal_response"": ""I'd be happy to explain the available payment methods.""}","```json
+{
+  ""category"": ""Payment"",
+  ""priority"": ""Low"",
+  ""sentiment"": ""Neutral"",
+  ""recommended_action"": ""Provide more detailed information about accepted payment methods."",
+  ""tool_required"": null,
+  ""escalation"": false,
+  ""ideal_response"": ""Thank you for your inquiry regarding our payment options. We currently accept various credit/debit card payments as well as PayPal and Apple Pay. Please let us know if there's anything else we can assist with.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,131,"Customer message: What payment methods do you accept? Please let me know what I should do.
+Order reference: Not provided",False,7.013925655999628,"{""category"": ""Payment"", ""priority"": ""Low"", ""sentiment"": ""Neutral"", ""recommended_action"": ""provide_payment_information"", ""tool_required"": false, ""escalation"": false, ""ideal_response"": ""I'd be happy to explain the available payment methods.""}","```json
+{
+  ""category"": ""Payment"",
+  ""priority"": ""Low"",
+  ""sentiment"": ""Neutral"",
+  ""recommended_action"": ""Contact our Customer Support team for assistance."",
+  ""tool_required"": null,
+  ""escalation"": false,
+  ""ideal_response"": ""Hello! Thank you for your inquiry regarding our payment options. We currently accept various credit/debit card payments as well as PayPal and Apple Pay. If you need further assistance, please feel free to reach out to us via email at [support@example.com] or by phone at (123) 456-7890.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,132,"Customer message: Do you offer gift wrapping?
+Order reference: Not provided",False,4.9254060330003995,"{""category"": ""Other"", ""priority"": ""Low"", ""sentiment"": ""Neutral"", ""recommended_action"": ""provide_general_information"", ""tool_required"": false, ""escalation"": false, ""ideal_response"": ""I'd be happy to explain our available services.""}","```json
+{
+  ""category"": ""Other"",
+  ""priority"": ""Low"",
+  ""sentiment"": ""Neutral"",
+  ""recommended_action"": ""Contact our Gift Wrapping service if interested."",
+  ""tool_required"": null,
+  ""escalation"": false,
+  ""ideal_response"": ""Thank you for your inquiry! We do not currently offer gift wrapping services. If you're interested in this feature, please let us know, and we'll ensure it's added to our product offerings.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,133,"Customer message: The product doesn't turn on. I'd appreciate a quick response.
+Order reference: SYN-PRO-01-23",False,6.835243728000023,"{""category"": ""Product Issue"", ""priority"": ""High"", ""sentiment"": ""Negative"", ""recommended_action"": ""troubleshoot_product"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'm sorry about the problem. Let's investigate the product issue.""}","```json
+{
+  ""category"": ""Product Issue"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Negative"",
+  ""recommended_action"": ""Contact our Customer Support team immediately."",
+  ""tool_required"": null,
+  ""escalation"": true,
+  ""ideal_response"": ""Thank you for reaching out with your concern about the product not turning on. We understand this issue is important to you and we will prioritize it as soon as possible. Please provide us with any additional information you may have regarding the product model or serial number so we can expedite our investigation. Our Customer Support team will be in touch shortly.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,134,"Customer message: Where is my order? What are the next steps?
+Order reference: SYN-DEL-00-20",False,4.661135306000688,"{""category"": ""Delivery"", ""priority"": ""Medium"", ""sentiment"": ""Neutral"", ""recommended_action"": ""check_delivery_status"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'll check the latest delivery information for you.""}","```json
+{
+  ""category"": ""Delivery"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Neutral"",
+  ""recommended_action"": ""Contact our customer service team for assistance."",
+  ""tool_required"": null,
+  ""escalation"": true,
+  ""ideal_response"": ""Thank you for reaching out. We're currently working on your order and will provide updates as soon as we have more information. Please allow up to 48 hours for delivery.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,135,"Customer message: Support team, What payment methods do you accept?
+Order reference: Not provided",False,4.560101750000285,"{""category"": ""Payment"", ""priority"": ""Low"", ""sentiment"": ""Neutral"", ""recommended_action"": ""provide_payment_information"", ""tool_required"": false, ""escalation"": false, ""ideal_response"": ""I'd be happy to explain the available payment methods.""}","```json
+{
+  ""category"": ""Payment"",
+  ""priority"": ""Low"",
+  ""sentiment"": ""Neutral"",
+  ""recommended_action"": ""Provide information on accepted payment methods."",
+  ""tool_required"": null,
+  ""escalation"": false,
+  ""ideal_response"": ""Hello! We're here to help with your questions about our payment options. Please let us know if there's anything else we can assist you with.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,136,"Customer message: My product broke during the warranty period. I need your assistance.
+Order reference: SYN-WAR-03-16",False,5.453867351000554,"{""category"": ""Warranty"", ""priority"": ""High"", ""sentiment"": ""Negative"", ""recommended_action"": ""investigate_warranty_claim"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'm sorry about the problem. Let's review your warranty claim.""}","```json
+{
+  ""category"": ""Product Issue"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Negative"",
+  ""recommended_action"": ""Contact our Customer Support team for assistance."",
+  ""tool_required"": null,
+  ""escalation"": true,
+  ""ideal_response"": ""Thank you for reaching out with your issue. We understand this is concerning, and we're here to help. Please provide us with more details about the product and the warranty period so we can assist you effectively.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,137,"Customer message: Where is my order? Please let me know what I should do.
+Order reference: SYN-DEL-00-12",False,6.10717365399978,"{""category"": ""Delivery"", ""priority"": ""Medium"", ""sentiment"": ""Neutral"", ""recommended_action"": ""check_delivery_status"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'll check the latest delivery information for you.""}","```json
+{
+  ""category"": ""Delivery"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Neutral"",
+  ""recommended_action"": ""Contact our customer service team to inquire about your order status."",
+  ""tool_required"": null,
+  ""escalation"": false,
+  ""ideal_response"": ""Hello! Thank you for reaching out. We're currently unable to provide specific delivery updates at this time. However, we can assist you in finding the appropriate contact person within our customer service team who will be able to guide you through the process of tracking your order. Would you like to proceed with this option?""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,138,"Customer message: Can someone assist me? How can I reset my password?
+Order reference: Not provided",False,5.593109888000072,"{""category"": ""Account"", ""priority"": ""Low"", ""sentiment"": ""Neutral"", ""recommended_action"": ""provide_password_reset_instructions"", ""tool_required"": false, ""escalation"": false, ""ideal_response"": ""You can use the Forgot Password option on the login page.""}","```json
+{
+  ""category"": ""Account"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Neutral"",
+  ""recommended_action"": ""Please follow the steps in our help center to reset your password."",
+  ""tool_required"": null,
+  ""escalation"": false,
+  ""ideal_response"": ""Hello! If you need assistance with resetting your password, please visit our help center at [help center URL] and follow the instructions there. We're here to help!""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,139,"Customer message: Could you please help me? Where is my refund?
+Order reference: SYN-REF-00-03",False,4.181760887999189,"{""category"": ""Refund"", ""priority"": ""High"", ""sentiment"": ""Negative"", ""recommended_action"": ""check_refund_status"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'm sorry for the wait. I'll check your refund status.""}","```json
+{
+  ""category"": ""Refund"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Negative"",
+  ""recommended_action"": ""Provide assistance in processing the refund request."",
+  ""tool_required"": null,
+  ""escalation"": true,
+  ""ideal_response"": ""I'm sorry to hear that you're experiencing issues with your refund. Please provide any additional information we may need to assist you.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,140,"Customer message: Where is my refund? Please help me.
+Order reference: SYN-REF-00-05",False,5.603785803000392,"{""category"": ""Refund"", ""priority"": ""High"", ""sentiment"": ""Negative"", ""recommended_action"": ""check_refund_status"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'm sorry for the wait. I'll check your refund status.""}","```json
+{
+  ""category"": ""Refund"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Negative"",
+  ""recommended_action"": ""Provide assistance in tracking the refund process."",
+  ""tool_required"": null,
+  ""escalation"": true,
+  ""ideal_response"": ""I'm sorry to hear that you're experiencing issues with your refund. I can guide you through the steps we take to process refunds. Could you please provide us with your order number so we can check its status?""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,141,"Customer message: Could you please help me? I ordered the wrong item. Please help me cancel.
+Order reference: SYN-CAN-01-03",False,4.7319970100006685,"{""category"": ""Cancellation"", ""priority"": ""Medium"", ""sentiment"": ""Negative"", ""recommended_action"": ""check_cancellation_eligibility"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'll check your order status before advising you about cancellation.""}","```json
+{
+  ""category"": ""Refund"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Negative"",
+  ""recommended_action"": ""Contact our support team immediately to proceed with the cancellation."",
+  ""tool_required"": null,
+  ""escalation"": true,
+  ""ideal_response"": ""Thank you for reaching out. We understand this is a critical issue. Our support team will assist you in cancelling your order as soon as possible.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,142,"Customer message: I'm contacting support because My product broke during the warranty period.
+Order reference: SYN-WAR-03-08",False,6.450056057999973,"{""category"": ""Warranty"", ""priority"": ""High"", ""sentiment"": ""Negative"", ""recommended_action"": ""investigate_warranty_claim"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'm sorry about the problem. Let's review your warranty claim.""}","```json
+{
+  ""category"": ""Product Issue"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Negative"",
+  ""recommended_action"": ""Provide detailed information about the issue and request immediate repair or replacement."",
+  ""tool_required"": null,
+  ""escalation"": true,
+  ""ideal_response"": ""Thank you for reaching out with your concern regarding the broken product. We understand this is a critical matter and we will prioritize it immediately. Please provide us with any additional details such as the model number of the product, the date of purchase, and any relevant serial numbers. Our team will assist you in resolving this issue promptly.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,143,"Customer message: How can I reset my password? Please help me.
+Order reference: Not provided",False,4.9582122009996965,"{""category"": ""Account"", ""priority"": ""Low"", ""sentiment"": ""Neutral"", ""recommended_action"": ""provide_password_reset_instructions"", ""tool_required"": false, ""escalation"": false, ""ideal_response"": ""You can use the Forgot Password option on the login page.""}","```json
+{
+  ""category"": ""Account"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Neutral"",
+  ""recommended_action"": ""Please follow the steps in our Help Center to reset your password."",
+  ""tool_required"": null,
+  ""escalation"": false,
+  ""ideal_response"": ""Hello! If you need assistance with resetting your password, please refer to our Help Center for detailed instructions. Thank you.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,144,"Customer message: I have a question. Where is my refund?
+Order reference: SYN-REF-00-07",False,5.25530782900023,"{""category"": ""Refund"", ""priority"": ""High"", ""sentiment"": ""Negative"", ""recommended_action"": ""check_refund_status"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'm sorry for the wait. I'll check your refund status.""}","```json
+{
+  ""category"": ""Refund"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Negative"",
+  ""recommended_action"": ""Provide assistance in tracking the refund process."",
+  ""tool_required"": null,
+  ""escalation"": true,
+  ""ideal_response"": ""I'm sorry to hear you're having trouble with your refund. Please check our refund status page at [refund-status.com] for updates on your transaction. If you need further assistance, please let us know.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,145,"Customer message: What payment methods do you accept?
+Order reference: Not provided",False,5.3115999569999985,"{""category"": ""Payment"", ""priority"": ""Low"", ""sentiment"": ""Neutral"", ""recommended_action"": ""provide_payment_information"", ""tool_required"": false, ""escalation"": false, ""ideal_response"": ""I'd be happy to explain the available payment methods.""}","```json
+{
+  ""category"": ""Payment"",
+  ""priority"": ""Low"",
+  ""sentiment"": ""Neutral"",
+  ""recommended_action"": ""Provide information on accepted payment methods."",
+  ""tool_required"": null,
+  ""escalation"": false,
+  ""ideal_response"": ""Hello! We accept various payment methods such as credit/debit cards, PayPal, and Apple Pay. Please let us know if you need assistance with any of these options.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,146,"Customer message: How can I reset my password? I'd appreciate a quick response.
+Order reference: Not provided",False,4.965014366000105,"{""category"": ""Account"", ""priority"": ""Low"", ""sentiment"": ""Neutral"", ""recommended_action"": ""provide_password_reset_instructions"", ""tool_required"": false, ""escalation"": false, ""ideal_response"": ""You can use the Forgot Password option on the login page.""}","```json
+{
+  ""category"": ""Account"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Neutral"",
+  ""recommended_action"": ""Please follow the steps in our help center to reset your password."",
+  ""tool_required"": null,
+  ""escalation"": false,
+  ""ideal_response"": ""Hello! If you need assistance with resetting your password, please visit our help center at [help center URL] and follow the instructions there. We're here to assist you quickly.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,147,"Customer message: Hello, I ordered the wrong item. Please help me cancel.
+Order reference: SYN-CAN-01-01",False,4.550014173999443,"{""category"": ""Cancellation"", ""priority"": ""Medium"", ""sentiment"": ""Negative"", ""recommended_action"": ""check_cancellation_eligibility"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'll check your order status before advising you about cancellation.""}","```json
+{
+  ""category"": ""Refund"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Negative"",
+  ""recommended_action"": ""Contact our support team immediately to initiate the refund process."",
+  ""tool_required"": null,
+  ""escalation"": true,
+  ""ideal_response"": ""Thank you for reaching out. We understand this is a critical issue. Our support team will assist you in cancelling your order as soon as possible.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,148,"Customer message: Where is my refund? I'd appreciate a quick response.
+Order reference: SYN-REF-00-23",False,4.6884699510001155,"{""category"": ""Refund"", ""priority"": ""High"", ""sentiment"": ""Negative"", ""recommended_action"": ""check_refund_status"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'm sorry for the wait. I'll check your refund status.""}","```json
+{
+  ""category"": ""Refund"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Negative"",
+  ""recommended_action"": ""Provide a prompt refund update"",
+  ""tool_required"": null,
+  ""escalation"": false,
+  ""ideal_response"": ""We're working on your refund request. We'll let you know as soon as it's processed.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,149,"Customer message: My product broke during the warranty period. Can you look into this?
+Order reference: SYN-WAR-03-06",False,4.234861656000248,"{""category"": ""Warranty"", ""priority"": ""High"", ""sentiment"": ""Negative"", ""recommended_action"": ""investigate_warranty_claim"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'm sorry about the problem. Let's review your warranty claim.""}","```json
+{
+  ""category"": ""Product Issue"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Negative"",
+  ""recommended_action"": ""Contact our Customer Support team for assistance."",
+  ""tool_required"": null,
+  ""escalation"": true,
+  ""ideal_response"": ""Thank you for reaching out with your issue. We will investigate it immediately and provide you with an update as soon as possible.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,150,"Customer message: I'm contacting support because Where is my refund?
+Order reference: SYN-REF-00-08",False,5.826523805999386,"{""category"": ""Refund"", ""priority"": ""High"", ""sentiment"": ""Negative"", ""recommended_action"": ""check_refund_status"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'm sorry for the wait. I'll check your refund status.""}","```json
+{
+  ""category"": ""Refund"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Negative"",
+  ""recommended_action"": ""Provide a refund within 3 business days."",
+  ""tool_required"": null,
+  ""escalation"": true,
+  ""ideal_response"": ""Thank you for reaching out. We understand your concern regarding the refund. Please allow us some time to process this request as we aim to resolve it promptly. Once processed, we will provide you with further instructions on how to proceed.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,151,"Customer message: My product broke during the warranty period.
+Order reference: SYN-WAR-03-00",False,5.639671347999865,"{""category"": ""Warranty"", ""priority"": ""High"", ""sentiment"": ""Negative"", ""recommended_action"": ""investigate_warranty_claim"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'm sorry about the problem. Let's review your warranty claim.""}","```json
+{
+  ""category"": ""Product Issue"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Negative"",
+  ""recommended_action"": ""Contact our Customer Support team for assistance."",
+  ""tool_required"": null,
+  ""escalation"": true,
+  ""ideal_response"": ""Thank you for reaching out with your issue. We understand this is concerning. Please provide us with more details about the product and its condition so we can assist you better. Our dedicated Customer Support team will be in touch shortly.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,152,"Customer message: Do you offer gift wrapping? Thank you for looking into this.
+Order reference: Not provided",False,4.328491414000382,"{""category"": ""Other"", ""priority"": ""Low"", ""sentiment"": ""Neutral"", ""recommended_action"": ""provide_general_information"", ""tool_required"": false, ""escalation"": false, ""ideal_response"": ""I'd be happy to explain our available services.""}","```json
+{
+  ""category"": ""Other"",
+  ""priority"": ""Low"",
+  ""sentiment"": ""Neutral"",
+  ""recommended_action"": ""Provide gift wrapping service if applicable."",
+  ""tool_required"": null,
+  ""escalation"": false,
+  ""ideal_response"": ""Thank you for your inquiry! We do not currently offer gift wrapping services. Please let us know if there's anything else we can assist with.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,153,"Customer message: What payment methods do you accept? Could you check this for me?
+Order reference: Not provided",False,5.662415179000163,"{""category"": ""Payment"", ""priority"": ""Low"", ""sentiment"": ""Neutral"", ""recommended_action"": ""provide_payment_information"", ""tool_required"": false, ""escalation"": false, ""ideal_response"": ""I'd be happy to explain the available payment methods.""}","```json
+{
+  ""category"": ""Payment"",
+  ""priority"": ""Medium"",
+  ""sentiment"": ""Neutral"",
+  ""recommended_action"": ""Provide more detailed information about the issue."",
+  ""tool_required"": null,
+  ""escalation"": false,
+  ""ideal_response"": ""Hello! Thank you for reaching out. We accept various payment methods such as credit cards, debit cards, PayPal, and Apple Pay. Please let us know if there's anything else we can assist with.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,154,"Customer message: I have a question. What payment methods do you accept?
+Order reference: Not provided",False,4.619963565000035,"{""category"": ""Payment"", ""priority"": ""Low"", ""sentiment"": ""Neutral"", ""recommended_action"": ""provide_payment_information"", ""tool_required"": false, ""escalation"": false, ""ideal_response"": ""I'd be happy to explain the available payment methods.""}","```json
+{
+  ""category"": ""Payment"",
+  ""priority"": ""Low"",
+  ""sentiment"": ""Neutral"",
+  ""recommended_action"": ""Provide information on accepted payment methods."",
+  ""tool_required"": null,
+  ""escalation"": false,
+  ""ideal_response"": ""Hello! We accept various payment methods such as credit cards, debit cards, PayPal, and Apple Pay. Please let us know if you need assistance with any of these options.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,155,"Customer message: Please advise me. What payment methods do you accept?
+Order reference: Not provided",False,5.286837071999798,"{""category"": ""Payment"", ""priority"": ""Low"", ""sentiment"": ""Neutral"", ""recommended_action"": ""provide_payment_information"", ""tool_required"": false, ""escalation"": false, ""ideal_response"": ""I'd be happy to explain the available payment methods.""}","```json
+{
+  ""category"": ""Payment"",
+  ""priority"": ""Low"",
+  ""sentiment"": ""Neutral"",
+  ""recommended_action"": ""Provide information on accepted payment methods."",
+  ""tool_required"": null,
+  ""escalation"": false,
+  ""ideal_response"": ""Hello! Thank you for reaching out. We currently accept various payment methods such as credit/debit cards, PayPal, and Apple Pay. If you have any questions about our payment options, feel free to ask.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,156,"Customer message: Hi, My product broke during the warranty period.
+Order reference: SYN-WAR-03-02",False,5.647280569999566,"{""category"": ""Warranty"", ""priority"": ""High"", ""sentiment"": ""Negative"", ""recommended_action"": ""investigate_warranty_claim"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'm sorry about the problem. Let's review your warranty claim.""}","```json
+{
+  ""category"": ""Product Issue"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Negative"",
+  ""recommended_action"": ""Contact our Customer Support team for assistance."",
+  ""tool_required"": null,
+  ""escalation"": true,
+  ""ideal_response"": ""Thank you for reaching out with your issue. We understand this is concerning. Please provide us with more details about the product and its condition so we can assist you better. Our dedicated Customer Support team will be in touch shortly.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,157,"Customer message: The product doesn't turn on. Thank you for looking into this.
+Order reference: SYN-PRO-01-18",False,5.512883176999821,"{""category"": ""Product Issue"", ""priority"": ""High"", ""sentiment"": ""Negative"", ""recommended_action"": ""troubleshoot_product"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'm sorry about the problem. Let's investigate the product issue.""}","```json
+{
+  ""category"": ""Product Issue"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Negative"",
+  ""recommended_action"": ""Contact our Customer Support team for further assistance."",
+  ""tool_required"": null,
+  ""escalation"": true,
+  ""ideal_response"": ""Thank you for reaching out with your concern about the product not turning on. We appreciate your patience as we investigate this issue. Our dedicated Customer Support team will be in touch shortly to assist you. Please provide any additional details or images if possible.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,158,"Customer message: Where is my refund? Can you look into this?
+Order reference: SYN-REF-00-06",False,6.035509860000275,"{""category"": ""Refund"", ""priority"": ""High"", ""sentiment"": ""Negative"", ""recommended_action"": ""check_refund_status"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'm sorry for the wait. I'll check your refund status.""}","```json
+{
+  ""category"": ""Refund"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Negative"",
+  ""recommended_action"": ""Follow up with the support team regarding the refund status."",
+  ""tool_required"": null,
+  ""escalation"": true,
+  ""ideal_response"": ""I'm sorry to hear that you're experiencing issues with your refund. I will follow up with our support team immediately to check on its progress. Please provide any additional information that might help us expedite the process.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,159,"Customer message: I ordered the wrong item. Please help me cancel. Could you check this for me?
+Order reference: SYN-CAN-01-14",False,4.444628636000743,"{""category"": ""Cancellation"", ""priority"": ""Medium"", ""sentiment"": ""Negative"", ""recommended_action"": ""check_cancellation_eligibility"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'll check your order status before advising you about cancellation.""}","```json
+{
+  ""category"": ""Refund"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Negative"",
+  ""recommended_action"": ""Contact our support team immediately to proceed with the cancellation."",
+  ""tool_required"": null,
+  ""escalation"": true,
+  ""ideal_response"": ""Thank you for reaching out. We understand your situation. Our support team will be in touch shortly to assist you with the cancellation process.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,160,"Customer message: I would like to ask about this: The product doesn't turn on.
+Order reference: SYN-PRO-01-13",False,5.4766016920002585,"{""category"": ""Product Issue"", ""priority"": ""High"", ""sentiment"": ""Negative"", ""recommended_action"": ""troubleshoot_product"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'm sorry about the problem. Let's investigate the product issue.""}","```json
+{
+  ""category"": ""Product Issue"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Negative"",
+  ""recommended_action"": ""Contact our Customer Support team for assistance."",
+  ""tool_required"": null,
+  ""escalation"": true,
+  ""ideal_response"": ""Thank you for reaching out with your concern regarding the product not turning on. We appreciate your patience as we investigate further. Our dedicated support team will be in touch shortly to assist you.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,161,"Customer message: Where is my refund? Thank you for looking into this.
+Order reference: SYN-REF-00-18",False,4.797645327000282,"{""category"": ""Refund"", ""priority"": ""High"", ""sentiment"": ""Negative"", ""recommended_action"": ""check_refund_status"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'm sorry for the wait. I'll check your refund status.""}","```json
+{
+  ""category"": ""Refund"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Negative"",
+  ""recommended_action"": ""Follow up with the support team regarding the refund status."",
+  ""tool_required"": null,
+  ""escalation"": true,
+  ""ideal_response"": ""Thank you for your patience. We're currently working on resolving this issue. Please check your account for any updates. If you need further assistance, feel free to reach out.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,162,"Customer message: Where is my order? Can you look into this?
+Order reference: SYN-DEL-00-06",False,5.014219308000065,"{""category"": ""Delivery"", ""priority"": ""Medium"", ""sentiment"": ""Neutral"", ""recommended_action"": ""check_delivery_status"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'll check the latest delivery information for you.""}","```json
+{
+  ""category"": ""Delivery"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Negative"",
+  ""recommended_action"": ""Follow up with the shipping company to check the status of your order."",
+  ""tool_required"": null,
+  ""escalation"": true,
+  ""ideal_response"": ""I'm sorry to hear that your order hasn't arrived yet. I recommend reaching out directly to the shipping company responsible for delivering your order. They can provide more accurate updates on its current status.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,163,"Customer message: Good day! The product doesn't turn on.
+Order reference: SYN-PRO-01-10",False,5.642423444999622,"{""category"": ""Product Issue"", ""priority"": ""High"", ""sentiment"": ""Negative"", ""recommended_action"": ""troubleshoot_product"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'm sorry about the problem. Let's investigate the product issue.""}","```json
+{
+  ""category"": ""Product Issue"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Negative"",
+  ""recommended_action"": ""Contact our Customer Support team for assistance."",
+  ""tool_required"": null,
+  ""escalation"": true,
+  ""ideal_response"": ""Thank you for reaching out with your concern about the product not turning on. We appreciate your patience as we investigate this issue. Our dedicated support team will be in touch shortly to assist you further.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,164,"Customer message: I need some assistance. How can I reset my password?
+Order reference: Not provided",False,4.524701961000574,"{""category"": ""Account"", ""priority"": ""Low"", ""sentiment"": ""Neutral"", ""recommended_action"": ""provide_password_reset_instructions"", ""tool_required"": false, ""escalation"": false, ""ideal_response"": ""You can use the Forgot Password option on the login page.""}","```json
+{
+  ""category"": ""Account"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Neutral"",
+  ""recommended_action"": ""Please follow the steps in our help center to reset your password."",
+  ""tool_required"": null,
+  ""escalation"": false,
+  ""ideal_response"": ""Hello! If you're having trouble resetting your password, please check out our help center for step-by-step instructions on how to do so.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,165,"Customer message: Could you please help me? How can I reset my password?
+Order reference: Not provided",False,6.287214750000203,"{""category"": ""Account"", ""priority"": ""Low"", ""sentiment"": ""Neutral"", ""recommended_action"": ""provide_password_reset_instructions"", ""tool_required"": false, ""escalation"": false, ""ideal_response"": ""You can use the Forgot Password option on the login page.""}","```json
+{
+  ""category"": ""Account"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Negative"",
+  ""recommended_action"": ""Contact Customer Support"",
+  ""tool_required"": null,
+  ""escalation"": false,
+  ""ideal_response"": ""Hello! Thank you for reaching out. To reset your password, please follow these steps:\n1. Go to our website.\n2. Click on 'Forgot Password'.\n3. Enter your email address associated with your account.\n4. Follow the instructions to reset your password.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,166,"Customer message: I wanted to report that My product broke during the warranty period.
+Order reference: SYN-WAR-03-19",False,5.204265072999988,"{""category"": ""Warranty"", ""priority"": ""High"", ""sentiment"": ""Negative"", ""recommended_action"": ""investigate_warranty_claim"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'm sorry about the problem. Let's review your warranty claim.""}","```json
+{
+  ""category"": ""Product Issue"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Negative"",
+  ""recommended_action"": ""Contact our Customer Support team for assistance."",
+  ""tool_required"": null,
+  ""escalation"": true,
+  ""ideal_response"": ""Thank you for reaching out with your concern regarding the issue with your product. We understand this can be frustrating, and we're here to help. Please provide us with more details about the specific issue so we can address it promptly.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,167,"Customer message: I ordered the wrong item. Please help me cancel. I'd appreciate a quick response.
+Order reference: SYN-CAN-01-23",False,4.98343573800048,"{""category"": ""Cancellation"", ""priority"": ""Medium"", ""sentiment"": ""Negative"", ""recommended_action"": ""check_cancellation_eligibility"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'll check your order status before advising you about cancellation.""}","```json
+{
+  ""category"": ""Cancellation"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Negative"",
+  ""recommended_action"": ""Contact our support team immediately to proceed with the cancellation."",
+  ""tool_required"": null,
+  ""escalation"": true,
+  ""ideal_response"": ""Thank you for reaching out. We understand this is a critical issue. Our support team will assist you promptly. Please provide your order reference so we can expedite the process.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,168,"Customer message: I wanted to report that The product doesn't turn on.
+Order reference: SYN-PRO-01-19",False,6.4992854640004225,"{""category"": ""Product Issue"", ""priority"": ""High"", ""sentiment"": ""Negative"", ""recommended_action"": ""troubleshoot_product"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'm sorry about the problem. Let's investigate the product issue.""}","```json
+{
+  ""category"": ""Product Issue"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Negative"",
+  ""recommended_action"": ""Contact our Customer Support team for assistance."",
+  ""tool_required"": null,
+  ""escalation"": true,
+  ""ideal_response"": ""Thank you for reaching out with your concern about the product not turning on. We appreciate your feedback and will prioritize this issue for immediate attention. Our dedicated support team is here to help resolve any issues you may be experiencing. Please provide us with your contact information so we can assist you as soon as possible.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,169,"Customer message: How can I reset my password? Could you check this for me?
+Order reference: Not provided",False,4.4507312140003705,"{""category"": ""Account"", ""priority"": ""Low"", ""sentiment"": ""Neutral"", ""recommended_action"": ""provide_password_reset_instructions"", ""tool_required"": false, ""escalation"": false, ""ideal_response"": ""You can use the Forgot Password option on the login page.""}","```json
+{
+  ""category"": ""Account"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Neutral"",
+  ""recommended_action"": ""Please follow the steps in your account settings to reset your password."",
+  ""tool_required"": null,
+  ""escalation"": false,
+  ""ideal_response"": ""Hello! If you need help resetting your password, please refer to the instructions within your account dashboard. We're here to assist you.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,170,"Customer message: Please advise me. Do you offer gift wrapping?
+Order reference: Not provided",False,5.096764410000105,"{""category"": ""Other"", ""priority"": ""Low"", ""sentiment"": ""Neutral"", ""recommended_action"": ""provide_general_information"", ""tool_required"": false, ""escalation"": false, ""ideal_response"": ""I'd be happy to explain our available services.""}","```json
+{
+  ""category"": ""Other"",
+  ""priority"": ""Low"",
+  ""sentiment"": ""Neutral"",
+  ""recommended_action"": ""Provide gift wrapping service if applicable."",
+  ""tool_required"": null,
+  ""escalation"": false,
+  ""ideal_response"": ""Thank you for your inquiry! We do not currently offer gift wrapping services. However, we can assist with any other requests you may have.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,171,"Customer message: I ordered the wrong item. Please help me cancel. What are the next steps?
+Order reference: SYN-CAN-01-20",False,5.213894436000373,"{""category"": ""Cancellation"", ""priority"": ""Medium"", ""sentiment"": ""Negative"", ""recommended_action"": ""check_cancellation_eligibility"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'll check your order status before advising you about cancellation.""}","```json
+{
+  ""category"": ""Cancellation"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Negative"",
+  ""recommended_action"": ""Contact our support team immediately to proceed with the cancellation."",
+  ""tool_required"": null,
+  ""escalation"": true,
+  ""ideal_response"": ""Thank you for reaching out. We understand this is a critical issue. Our support team will assist you in cancelling your order as soon as possible. Please provide us with your order confirmation number so we can expedite the process.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,172,"Customer message: Can someone assist me? Do you offer gift wrapping?
+Order reference: Not provided",False,4.820637906999764,"{""category"": ""Other"", ""priority"": ""Low"", ""sentiment"": ""Neutral"", ""recommended_action"": ""provide_general_information"", ""tool_required"": false, ""escalation"": false, ""ideal_response"": ""I'd be happy to explain our available services.""}","```json
+{
+  ""category"": ""Other"",
+  ""priority"": ""Low"",
+  ""sentiment"": ""Neutral"",
+  ""recommended_action"": ""Contact our Gift Wrapping service if interested."",
+  ""tool_required"": null,
+  ""escalation"": false,
+  ""ideal_response"": ""Hello! I'm here to help. If you're interested in gift wrapping, we can assist with that. Please let us know how we can accommodate your request.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,173,"Customer message: I would like to ask about this: Where is my order?
+Order reference: SYN-DEL-00-13",False,5.272390232999896,"{""category"": ""Delivery"", ""priority"": ""Medium"", ""sentiment"": ""Neutral"", ""recommended_action"": ""check_delivery_status"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'll check the latest delivery information for you.""}","```json
+{
+  ""category"": ""Delivery"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Neutral"",
+  ""recommended_action"": ""Provide tracking information"",
+  ""tool_required"": null,
+  ""escalation"": false,
+  ""ideal_response"": ""Hello! To help you with your query, we can provide you with the tracking number of your order. Please note that this will not give you the exact delivery time but will allow you to track your package.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,174,"Customer message: Do you offer gift wrapping? What are the next steps?
+Order reference: Not provided",False,5.077719527000227,"{""category"": ""Other"", ""priority"": ""Low"", ""sentiment"": ""Neutral"", ""recommended_action"": ""provide_general_information"", ""tool_required"": false, ""escalation"": false, ""ideal_response"": ""I'd be happy to explain our available services.""}","```json
+{
+  ""category"": ""Other"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Neutral"",
+  ""recommended_action"": ""Contact customer service for further assistance."",
+  ""tool_required"": null,
+  ""escalation"": false,
+  ""ideal_response"": ""Thank you for your inquiry! Gift wrapping services are not currently offered by our platform. For any future gifts, please consider selecting 'Gift Wrap' during checkout. If you have any other questions, feel free to reach out to us.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,175,"Customer message: My product broke during the warranty period. Please help me.
+Order reference: SYN-WAR-03-05",False,5.756609174999539,"{""category"": ""Warranty"", ""priority"": ""High"", ""sentiment"": ""Negative"", ""recommended_action"": ""investigate_warranty_claim"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'm sorry about the problem. Let's review your warranty claim.""}","```json
+{
+  ""category"": ""Product Issue"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Negative"",
+  ""recommended_action"": ""Provide assistance with warranty claims process"",
+  ""tool_required"": null,
+  ""escalation"": true,
+  ""ideal_response"": ""Thank you for reaching out. We understand your concern regarding the issue with your product. Our team will assist you in navigating through the warranty process. Please provide us with any additional information needed to expedite this process.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,176,"Customer message: I ordered the wrong item. Please help me cancel. Thank you for looking into this.
+Order reference: SYN-CAN-01-18",False,4.286354491000566,"{""category"": ""Cancellation"", ""priority"": ""Medium"", ""sentiment"": ""Negative"", ""recommended_action"": ""check_cancellation_eligibility"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'll check your order status before advising you about cancellation.""}","```json
+{
+  ""category"": ""Cancellation"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Negative"",
+  ""recommended_action"": ""Contact our support team immediately to proceed with the cancellation."",
+  ""tool_required"": null,
+  ""escalation"": true,
+  ""ideal_response"": ""Thank you for reaching out. We understand your situation and will assist you in cancelling the incorrect item as soon as possible.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,177,"Customer message: Could you please help me? Where is my order?
+Order reference: SYN-DEL-00-03",False,4.433562100999552,"{""category"": ""Delivery"", ""priority"": ""Medium"", ""sentiment"": ""Neutral"", ""recommended_action"": ""check_delivery_status"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'll check the latest delivery information for you.""}","```json
+{
+  ""category"": ""Delivery"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Negative"",
+  ""recommended_action"": ""Contact our customer service team immediately."",
+  ""tool_required"": null,
+  ""escalation"": true,
+  ""ideal_response"": ""Thank you for reaching out. We're here to assist you with your order. Please provide us with your order number so we can locate it for you.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,178,"Customer message: Can someone assist me? Where is my refund?
+Order reference: SYN-REF-00-11",False,4.691075696000553,"{""category"": ""Refund"", ""priority"": ""High"", ""sentiment"": ""Negative"", ""recommended_action"": ""check_refund_status"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'm sorry for the wait. I'll check your refund status.""}","```json
+{
+  ""category"": ""Refund"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Negative"",
+  ""recommended_action"": ""Contact our support team immediately."",
+  ""tool_required"": null,
+  ""escalation"": true,
+  ""ideal_response"": ""I'm here to help! Please provide your order reference so we can assist you with your refund request.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,179,"Customer message: The product doesn't turn on. Please help me.
+Order reference: SYN-PRO-01-05",False,4.550150492000284,"{""category"": ""Product Issue"", ""priority"": ""High"", ""sentiment"": ""Negative"", ""recommended_action"": ""troubleshoot_product"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'm sorry about the problem. Let's investigate the product issue.""}","```json
+{
+  ""category"": ""Product Issue"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Negative"",
+  ""recommended_action"": ""Contact our Customer Support team for assistance."",
+  ""tool_required"": null,
+  ""escalation"": true,
+  ""ideal_response"": ""Thank you for reaching out with your issue. We appreciate your patience as we investigate this matter. Our dedicated support team will be in touch shortly to assist you.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,180,"Customer message: Support team, Where is my refund?
+Order reference: SYN-REF-00-24",False,5.798421239000163,"{""category"": ""Refund"", ""priority"": ""High"", ""sentiment"": ""Negative"", ""recommended_action"": ""check_refund_status"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'm sorry for the wait. I'll check your refund status.""}","```json
+{
+  ""category"": ""Refund"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Negative"",
+  ""recommended_action"": ""Provide assistance in processing the refund."",
+  ""tool_required"": null,
+  ""escalation"": true,
+  ""ideal_response"": ""Thank you for reaching out with your query regarding the refund. We understand this might be concerning. Please allow us some time to process your request as we aim to resolve it promptly. In the meantime, please keep us updated on any changes.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,181,"Customer message: I wanted to report that Where is my order?
+Order reference: SYN-DEL-00-19",False,5.1197728779998215,"{""category"": ""Delivery"", ""priority"": ""Medium"", ""sentiment"": ""Neutral"", ""recommended_action"": ""check_delivery_status"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'll check the latest delivery information for you.""}","```json
+{
+  ""category"": ""Delivery"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Negative"",
+  ""recommended_action"": ""Please check your order status through the app or website."",
+  ""tool_required"": null,
+  ""escalation"": true,
+  ""ideal_response"": ""I'm sorry to hear you're experiencing issues with your order. Please ensure you've checked your order status in our app or website. If you need further assistance, please let us know.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,182,"Customer message: I wanted to report that What payment methods do you accept?
+Order reference: Not provided",False,3.9593796610006393,"{""category"": ""Payment"", ""priority"": ""Low"", ""sentiment"": ""Neutral"", ""recommended_action"": ""provide_payment_information"", ""tool_required"": false, ""escalation"": false, ""ideal_response"": ""I'd be happy to explain the available payment methods.""}","```json
+{
+  ""category"": ""Payment"",
+  ""priority"": ""Low"",
+  ""sentiment"": ""Neutral"",
+  ""recommended_action"": ""Provide more information about accepted payment methods."",
+  ""tool_required"": null,
+  ""escalation"": false,
+  ""ideal_response"": ""Thank you for reaching out. To assist you further, could you please provide your preferred payment method(s)?""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,183,"Customer message: Can you help me with this? Where is my order?
+Order reference: SYN-DEL-00-17",False,4.819864277000306,"{""category"": ""Delivery"", ""priority"": ""Medium"", ""sentiment"": ""Neutral"", ""recommended_action"": ""check_delivery_status"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'll check the latest delivery information for you.""}","```json
+{
+  ""category"": ""Delivery"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Neutral"",
+  ""recommended_action"": ""Please provide your order tracking number."",
+  ""tool_required"": null,
+  ""escalation"": false,
+  ""ideal_response"": ""Hello! I'm here to assist you. To track your order, please provide your order tracking number. Thank you.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,184,"Customer message: Can you help me with this? My product broke during the warranty period.
+Order reference: SYN-WAR-03-17",False,3.889120770999398,"{""category"": ""Warranty"", ""priority"": ""High"", ""sentiment"": ""Negative"", ""recommended_action"": ""investigate_warranty_claim"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'm sorry about the problem. Let's review your warranty claim.""}","```json
+{
+  ""category"": ""Product Issue"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Negative"",
+  ""recommended_action"": ""Contact our customer service team for assistance."",
+  ""tool_required"": null,
+  ""escalation"": true,
+  ""ideal_response"": ""Thank you for reaching out. I will assist you in resolving your issue as soon as possible.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,185,"Customer message: I'm contacting support because I ordered the wrong item. Please help me cancel.
+Order reference: SYN-CAN-01-08",False,9.798090134000631,"{""category"": ""Cancellation"", ""priority"": ""Medium"", ""sentiment"": ""Negative"", ""recommended_action"": ""check_cancellation_eligibility"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'll check your order status before advising you about cancellation.""}","```json
+{
+  ""category"": ""Product Issue"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Negative"",
+  ""recommended_action"": ""Please follow the steps provided in our support center to cancel your order."",
+  ""tool_required"": null,
+  ""escalation"": true,
+  ""ideal_response"": ""Thank you for reaching out. We understand this is a critical issue. Please proceed with the following steps:\n\n1. Go to [our support portal](https://www.example.com/support).\n2. Select 'Cancel Order' under the 'My Orders' section.\n3. Follow any additional prompts as directed.\n4. If prompted, enter your order confirmation number (SYN-CAN-01-08) and click 'Submit'.\n5. Confirm that you have completed all necessary steps.\n6. Once canceled, we will process a refund within 7 business days.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,186,"Customer message: I would like to ask about this: My product broke during the warranty period.
+Order reference: SYN-WAR-03-13",False,6.730068131000735,"{""category"": ""Warranty"", ""priority"": ""High"", ""sentiment"": ""Negative"", ""recommended_action"": ""investigate_warranty_claim"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'm sorry about the problem. Let's review your warranty claim.""}","```json
+{
+  ""category"": ""Product Issue"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Negative"",
+  ""recommended_action"": ""Contact our Customer Support team for further assistance."",
+  ""tool_required"": null,
+  ""escalation"": true,
+  ""ideal_response"": ""Thank you for reaching out with your concern regarding the broken product. We understand how frustrating it can be when something we purchase doesn't meet our expectations. Our dedicated Customer Support team will assist you in resolving this issue as soon as possible. Please provide us with any additional information you may have, such as the model number of the product or the date of purchase, so we can expedite the process.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,187,"Customer message: The product doesn't turn on. Can you look into this?
+Order reference: SYN-PRO-01-06",False,6.218426647999877,"{""category"": ""Product Issue"", ""priority"": ""High"", ""sentiment"": ""Negative"", ""recommended_action"": ""troubleshoot_product"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'm sorry about the problem. Let's investigate the product issue.""}","```json
+{
+  ""category"": ""Product Issue"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Negative"",
+  ""recommended_action"": ""Contact our Customer Support team for further assistance."",
+  ""tool_required"": null,
+  ""escalation"": true,
+  ""ideal_response"": ""Thank you for reaching out with your concern about the product not turning on. We appreciate your patience as we investigate this issue. Please provide us with any additional details such as the model number of the device and the date of purchase so we can expedite our response.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,188,"Customer message: My product broke during the warranty period. I would appreciate your help.
+Order reference: SYN-WAR-03-09",False,5.1308215349999955,"{""category"": ""Warranty"", ""priority"": ""High"", ""sentiment"": ""Negative"", ""recommended_action"": ""investigate_warranty_claim"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'm sorry about the problem. Let's review your warranty claim.""}","```json
+{
+  ""category"": ""Product Issue"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Negative"",
+  ""recommended_action"": ""Contact our Customer Support team for assistance."",
+  ""tool_required"": null,
+  ""escalation"": true,
+  ""ideal_response"": ""Thank you for reaching out with your issue. We understand this is concerning. Please provide us with more details about the product and its condition so we can assist you better. Our dedicated Customer Support team will be in touch shortly.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,189,"Customer message: Can you help me with this? Do you offer gift wrapping?
+Order reference: Not provided",False,4.490732236999975,"{""category"": ""Other"", ""priority"": ""Low"", ""sentiment"": ""Neutral"", ""recommended_action"": ""provide_general_information"", ""tool_required"": false, ""escalation"": false, ""ideal_response"": ""I'd be happy to explain our available services.""}","```json
+{
+  ""category"": ""Other"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Neutral"",
+  ""recommended_action"": ""Contact our Gift Wrapping Service"",
+  ""tool_required"": null,
+  ""escalation"": false,
+  ""ideal_response"": ""I'm sorry, but I don't have any information about your order. Could you please provide more details so we can assist you better?""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,190,"Customer message: Good day! I ordered the wrong item. Please help me cancel.
+Order reference: SYN-CAN-01-10",False,4.912456029000168,"{""category"": ""Cancellation"", ""priority"": ""Medium"", ""sentiment"": ""Negative"", ""recommended_action"": ""check_cancellation_eligibility"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'll check your order status before advising you about cancellation.""}","```json
+{
+  ""category"": ""Cancellation"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Negative"",
+  ""recommended_action"": ""Contact our support team immediately to proceed with the cancellation."",
+  ""tool_required"": null,
+  ""escalation"": true,
+  ""ideal_response"": ""Thank you for reaching out. We understand your situation. Our support team will assist you in cancelling the incorrect item as soon as possible.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,191,"Customer message: I have a question. My product broke during the warranty period.
+Order reference: SYN-WAR-03-07",False,5.12176573600027,"{""category"": ""Warranty"", ""priority"": ""High"", ""sentiment"": ""Negative"", ""recommended_action"": ""investigate_warranty_claim"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'm sorry about the problem. Let's review your warranty claim.""}","```json
+{
+  ""category"": ""Product Issue"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Negative"",
+  ""recommended_action"": ""Contact our Customer Support team for further assistance."",
+  ""tool_required"": null,
+  ""escalation"": true,
+  ""ideal_response"": ""Thank you for reaching out with your concern regarding the product issue. We understand this can be frustrating. Please provide us with more details about the warranty period and any specific issues you're experiencing so we can assist you better.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,192,"Customer message: I wanted to report that I ordered the wrong item. Please help me cancel.
+Order reference: SYN-CAN-01-19",False,4.949257273000512,"{""category"": ""Cancellation"", ""priority"": ""Medium"", ""sentiment"": ""Negative"", ""recommended_action"": ""check_cancellation_eligibility"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'll check your order status before advising you about cancellation.""}","```json
+{
+  ""category"": ""Cancellation"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Negative"",
+  ""recommended_action"": ""Contact our support team immediately to proceed with the cancellation."",
+  ""tool_required"": null,
+  ""escalation"": true,
+  ""ideal_response"": ""Thank you for reaching out. We understand your situation and will assist you in cancelling the incorrect item as soon as possible.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,193,"Customer message: Good day! Where is my order?
+Order reference: SYN-DEL-00-10",False,5.348179759999766,"{""category"": ""Delivery"", ""priority"": ""Medium"", ""sentiment"": ""Neutral"", ""recommended_action"": ""check_delivery_status"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'll check the latest delivery information for you.""}","```json
+{
+  ""category"": ""Delivery"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Neutral"",
+  ""recommended_action"": ""Please check your order status in the app or contact our customer service."",
+  ""tool_required"": null,
+  ""escalation"": false,
+  ""ideal_response"": ""Hello! Thank you for reaching out. We're here to help. Please ensure you've checked your order status within the app or contacted us directly at [customer service number]. If you need further assistance, please let us know.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,194,"Customer message: I'm contacting support because Where is my order?
+Order reference: SYN-DEL-00-08",False,4.46158763800031,"{""category"": ""Delivery"", ""priority"": ""Medium"", ""sentiment"": ""Neutral"", ""recommended_action"": ""check_delivery_status"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'll check the latest delivery information for you.""}","```json
+{
+  ""category"": ""Delivery"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Negative"",
+  ""recommended_action"": ""Provide tracking information"",
+  ""tool_required"": null,
+  ""escalation"": true,
+  ""ideal_response"": ""I'm sorry you're experiencing this issue. To help us better understand your situation, could you please provide your order's tracking number? This will allow us to check its status.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,195,"Customer message: Do you offer gift wrapping? I need your assistance.
+Order reference: Not provided",False,5.809316109000065,"{""category"": ""Other"", ""priority"": ""Low"", ""sentiment"": ""Neutral"", ""recommended_action"": ""provide_general_information"", ""tool_required"": false, ""escalation"": false, ""ideal_response"": ""I'd be happy to explain our available services.""}","```json
+{
+  ""category"": ""Other"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Neutral"",
+  ""recommended_action"": ""Contact our Gift Wrapping Service"",
+  ""tool_required"": null,
+  ""escalation"": false,
+  ""ideal_response"": ""Hello! Thank you for reaching out. We do not currently offer gift wrapping services. However, we can assist you in finding a local store that offers this service. Please let me know if there's anything else we can help with.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,196,"Customer message: Please advise me. Where is my order?
+Order reference: SYN-DEL-00-21",False,5.23971201600034,"{""category"": ""Delivery"", ""priority"": ""Medium"", ""sentiment"": ""Neutral"", ""recommended_action"": ""check_delivery_status"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'll check the latest delivery information for you.""}","```json
+{
+  ""category"": ""Delivery"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Neutral"",
+  ""recommended_action"": ""Please check your order status through our website or app."",
+  ""tool_required"": null,
+  ""escalation"": false,
+  ""ideal_response"": ""Thank you for reaching out. To help you with your query, please ensure you have checked your order status on our website or app. If you still cannot locate it, we recommend checking your email as orders often arrive there.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,197,"Customer message: I'm having an issue. What payment methods do you accept?
+Order reference: Not provided",False,5.41521130000001,"{""category"": ""Payment"", ""priority"": ""Low"", ""sentiment"": ""Neutral"", ""recommended_action"": ""provide_payment_information"", ""tool_required"": false, ""escalation"": false, ""ideal_response"": ""I'd be happy to explain the available payment methods.""}","```json
+{
+  ""category"": ""Payment"",
+  ""priority"": ""Low"",
+  ""sentiment"": ""Neutral"",
+  ""recommended_action"": ""Provide information on accepted payment methods."",
+  ""tool_required"": null,
+  ""escalation"": false,
+  ""ideal_response"": ""Hello! Thank you for reaching out. We accept various payment methods such as credit/debit cards, PayPal, and Apple Pay. Please let us know if there's anything else we can assist with.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,198,"Customer message: Good day! My product broke during the warranty period.
+Order reference: SYN-WAR-03-10",False,4.541053132999878,"{""category"": ""Warranty"", ""priority"": ""High"", ""sentiment"": ""Negative"", ""recommended_action"": ""investigate_warranty_claim"", ""tool_required"": true, ""escalation"": false, ""ideal_response"": ""I'm sorry about the problem. Let's review your warranty claim.""}","```json
+{
+  ""category"": ""Product Issue"",
+  ""priority"": ""High"",
+  ""sentiment"": ""Negative"",
+  ""recommended_action"": ""Contact our Customer Support team for assistance."",
+  ""tool_required"": null,
+  ""escalation"": true,
+  ""ideal_response"": ""Thank you for reaching out with your issue. We understand this is concerning. Please provide us with more details about the product and its condition so we can assist you better.""
+}
+```",False,False,False,False,False,False,False
+Base Qwen,199,"Customer message: Hello, Do you offer gift wrapping?
+Order reference: Not provided",False,3.8202707669997835,"{""category"": ""Other"", ""priority"": ""Low"", ""sentiment"": ""Neutral"", ""recommended_action"": ""provide_general_information"", ""tool_required"": false, ""escalation"": false, ""ideal_response"": ""I'd be happy to explain our available services.""}","```json
+{
+  ""category"": ""Other"",
+  ""priority"": ""Low"",
+  ""sentiment"": ""Neutral"",
+  ""recommended_action"": ""Provide gift wrap service if applicable."",
+  ""tool_required"": null,
+  ""escalation"": false,
+  ""ideal_response"": ""Hello! We do not currently offer gift wrapping services. Is there anything else I can assist you with?""
+}
+```",False,False,False,False,False,False,False
