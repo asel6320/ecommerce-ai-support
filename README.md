@@ -1,165 +1,181 @@
-# AI Customer Support Manager — E-commerce Capstone
+AI Customer Support Manager — E-commerce
+Капстон-проект 4-го модуля: адаптация LLM под задачи службы поддержки интернет-магазина с помощью QLoRA Fine-tuning.
 
-**Fine-tuned Qwen2.5-1.5B-Instruct (QLoRA) · PostgreSQL · FastAPI · Telegram**
+Система анализирует обращения клиентов, определяет категорию, приоритет, эмоциональный тон и рекомендуемое действие, проверяет информацию о заказах в PostgreSQL, формирует ответ и передаёт сложные обращения оператору.
+1. Модель и датасет
+- Базовая модель: Qwen/Qwen2.5-1.5B-Instruct.
+- Дообученный LoRA-адаптер: asel6320/qwen-ecommerce-support-qlora.
+- Датасет: asel6320/ecommerce-customer-support — название, использованное при подготовке проекта; необходимо иметь доступ к репозиторию.
+- Обучение: Google Colab, QLoRA / SFT.
+- Данные: 1 000 синтетических обращений (600 Train, 200 Validation, 200 Test). Разделение выполнено по исходным сценариям.
+В репозитории GitHub нет весов модели и секретных токенов. Веса автоматически загружаются из Hugging Face при запуске. Если адаптер находится в приватном репозитории, необходимо предоставить преподавателю право чтения; преподаватель использует собственный HF_TOKEN с соответствующими правами. Для публичного адаптера токен не требуется.
 
-This academic prototype classifies customer tickets, determines priority and sentiment, looks up verified order information, applies business rules, and drafts customer replies or records human escalation. The model was fine-tuned in Google Colab and its adapter was saved to Hugging Face. No paid LLM API, hosted inference endpoint or Docker Hub account is necessary.
+Код проекта: GitHub — asel6320/ecommerce-ai-support. Платный API LLM и платный хостинг не нужны. Повторно обучать модель для демонстрации не требуется.
+2. Инструкция для преподавателя: рекомендуемый запуск через Google Colab
+Для проверки проекта рекомендуется Google Colab: модель выполняется на GPU (если доступна бесплатная квота), не нужно устанавливать Docker или PostgreSQL на компьютер и не нужно повторно обучать модель.
+1. Скачать архив проекта с GitHub. Если репозиторий закрытый, потребуется предоставленный автором доступ.
+2. Открыть готовый notebook в Google Colab. Если прямая ссылка недоступна, распаковать архив и загрузить файл notebooks/ecommerce_demo_colab.ipynb вручную через Google Colab.
+3. В меню «Среда выполнения» → «Сменить среду выполнения» выбрать GPU (например, T4, если доступна).
+4. Запускать ячейки по порядку. Когда notebook запросит архив проекта, загрузить скачанный GitHub ZIP.
+5. Принять идентификатор asel6320/qwen-ecommerce-support-qlora. При необходимости ввести собственный Hugging Face read token. Для Telegram указать свой Bot Token; если оставить его пустым, notebook выполнит две демонстрационные операции через API.
+6. Запустить последнюю ячейку демонстрации. При использовании Telegram отправить боту напечатанную команду /start с кодом, затем /orders и тестовый вопрос.
+Colab загружает модель на GPU, создаёт временную PostgreSQL и использует FastAPI через внутрипроцессный ASGI-клиент. Это учебный способ запуска без публичного сетевого сервера. Система работает, пока активна сессия; после демонстрации её можно остановить. Локальная база автора на Mac не изменяется.
 
-## Model and dataset
+Для проверки только API Telegram-токен не нужен. Для тестирования бота и эскалации используйте сценарии из следующего раздела.
+3. Демонстрация через Telegram
+Для демонстрации через Telegram необходим собственный тестовый Telegram Bot Token, полученный у @BotFather.
 
-- Base: [Qwen/Qwen2.5-1.5B-Instruct](https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct)
-- Trained adapter: **YOUR_HF_USERNAME/qwen-ecommerce-support-qlora**
-- SFT dataset: **YOUR_HF_USERNAME/ecommerce-customer-support**
+При запуске через Colab введите токен по запросу notebook. При запуске через Docker добавьте значение TELEGRAM_BOT_TOKEN в локальный .env. Два процесса не должны одновременно получать обновления одного бота.
 
-Replace YOUR_HF_USERNAME with the student's actual Hugging Face owner in these values (or enter the real adapter ID when prompted). The model and dataset were previously uploaded by the student. The submission does not embed weights or credentials. For private repositories the instructor must have authorized access and use their own read token; a student's personal token must not be shared. A public model repository needs no token. The author decides repository visibility after checking that the files contain only permitted synthetic data.
+Только для Docker:
+docker compose --profile telegram up -d --build
+docker compose logs -f telegram
+Откройте своего бота в Telegram. В приватном чате выполните:
+- /start и через пробел код тестового клиента, напечатанный в Colab либо DEMO_ENROLL_CODE из .env — авторизация тестового клиента.
+- /orders — список его заказов.
+- Отправьте обычное сообщение на английском языке.
+Сообщение для проверки	Ожидаемый сценарий
+Where is my order 20001? It hasn't arrived.	Задержка доставки, In Transit
+Order 20002 says delivered, but I never received it.	Конфликт, требуется оператор
+I want to cancel order 20003.	Проверка возможности отмены
+Where is my refund for order 20004?	Статус возврата Completed
+Please cancel order 20005.	Отмена отправленного заказа, эскалация
+I was charged twice for order 20006.	Спорная оплата, эскалация
+Where is my order?	Запросить номер заказа; затем отправить 20007
+Where is order 10001?	Отказ в доступе к заказу другого клиента
+Фактический ответ может отличаться формулировкой; модель также может рекомендовать дополнительные эскалации.
 
-See [dataset documentation](data/README.md) and [evaluation report](results/capstone_evaluation.md).
+Режим оператора: команда /staff с кодом оператора из Colab либо DEMO_OPERATOR_CODE из .env, затем /queue. Для ответа человеку используется команда /reply TICKET_ID текст ответа с реальным идентификатором обращения.
 
-## 1. Instructor: run with Docker (no training)
+Клиент видит только подготовленный ответ. Категория, приоритет, настроение и решение об эскалации остаются внутренней информацией backend. В роли оператора категории показываются только при обращении к соответствующим командам.
 
-Requirements: Docker Engine with Docker Compose v2 (or Docker Desktop for Mac/Windows), Internet for the initial dependency and weight downloads, and Python 3 for the optional secret-generation script. A CPU-only container is supplied. Budget roughly 12 GB of available RAM for the Docker VM/processes (a host with 16 GB or more is recommended), 10–15 GB of free disk, and a few CPU cores. The 1.5B base model is loaded in float32 on CPU, so inference can be substantially slower than the measured Colab GPU experiment. Actual resource use depends on hardware. Use Colab below if the teacher's computer cannot run the model.
+Отмена заказа и возврат проверяются на соответствие правилам — реальные платежи и отмены автоматически не выполняются.
+4. Дополнительный вариант: запуск через Docker
+Повторное обучение не требуется. Docker запускает PostgreSQL, FastAPI и дообученную модель на CPU. Telegram — дополнительный интерфейс.
+Шаг 1. Подготовить компьютер
+Необходимо установить Docker Engine с Docker Compose v2 (либо Docker Desktop на macOS/Windows), запустить Docker и иметь доступ к Интернету для первой загрузки зависимостей и модели. Для скрипта настройки нужен Python 3.
 
-**A. Download the repository**
+Рекомендуется компьютер с 16 ГБ оперативной памяти или больше; модели и Docker желательно выделить около 12 ГБ доступной памяти и 10–15 ГБ свободного диска. Это ориентир, а не измеренное требование. CPU-инференс может быть существенно медленнее GPU. Если ресурсов недостаточно, используйте Google Colab (раздел 2).
+Шаг 2. Скачать проект
+Клонировать репозиторий:
+git clone https://github.com/asel6320/ecommerce-ai-support.git
+cd ecommerce-ai-support
+Или открыть переданную ссылку GitHub, нажать Code → Download ZIP, распаковать архив и открыть его корневую папку в терминале.
+Шаг 3. Настроить окружение
+В корне проекта выполнить:
+python3 scripts/setup_env.py
+Скрипт предложит идентификатор адаптера:
+asel6320/qwen-ecommerce-support-qlora
+Нажмите Enter, чтобы принять его. Для публичного адаптера можно оставить HF-токен пустым; для приватного — ввести собственный токен с разрешённым доступом. Telegram Bot Token также можно оставить пустым, если планируется проверка только через FastAPI.
 
-    git clone https://github.com/YOUR_GITHUB_USERNAME/ecommerce-ai-support.git
-    cd ecommerce-ai-support
+Скрипт создаст локальный файл .env с необходимыми параметрами и случайными секретами PostgreSQL/API. Файл .env.example является шаблоном. Не публикуйте .env на GitHub. Если .env уже создан, не запускайте скрипт повторно: при необходимости отредактируйте существующие настройки.
+Шаг 4. Запустить систему
+docker compose config --quiet
+docker compose up --build -d
+docker compose logs -f api
+При первом запуске Compose:
+1. Собирает образ приложения и устанавливает зависимости.
+2. Создаёт контейнер PostgreSQL и заполняет его синтетическими клиентами и заказами.
+3. Загружает базовую Qwen, подключает обученный LoRA-адаптер с Hugging Face.
+4. Запускает FastAPI.
+Дождитесь загрузки модели. Первая сборка и скачивание могут занять несколько минут или больше в зависимости от Интернета и компьютера.
+docker compose ps
+Статус API должен стать healthy. Проверить доступность API: 
+curl http://localhost:8080/health
+ Ctrl+C в окне просмотра логов останавливает просмотр логов, но не контейнеры.
+Шаг 5. Проверить работу системы
+Вариант A — через терминал:
+docker compose exec api python scripts/demo_requests.py
+Демонстрация всех семи сценариев:
+docker compose exec api python scripts/demo_requests.py --all
+Скрипт обращается к реально загруженной дообученной модели, выводит ответ клиенту, внутреннюю классификацию, факт поиска заказа и решение об эскалации.
 
-Use the student's actual GitHub URL, or use Code → Download ZIP and extract it. Private GitHub repositories require separate instructor access.
+Вариант B — Swagger UI:
 
-**B. Create local environment variables**
+Открыть http://localhost:8080/docs. Если порт изменён в .env, использовать указанный в нём порт.
 
-    python3 scripts/setup_env.py
+Выбрать POST /support/analyze, нажать Try it out, указать X-API-Key (значение SUPPORT_API_KEY из локального .env) и отправить JSON:
+{
+  "customer_message": "Order 10005 says delivered, but I never received it.",
+  "order_id": "10005",
+  "telegram_user_id": 900000005
+}
+Ожидаемый бизнес-сценарий: заказ записан как Delivered, но клиент оспаривает получение; система должна передать обращение оператору. Идентификатор клиента в примере является синтетическим. Для проверки не нужен Telegram-токен.
+Шаг 6. Остановить Docker
+docker compose --profile telegram down
+Данные PostgreSQL и скачанные веса сохраняются в Docker Volumes. При повторном запуске модель не требуется скачивать с нуля при сохранённом кеше.
+5. Архитектура
+```mermaid
+flowchart TD
+    A[Сообщение клиента в Telegram] --> B[FastAPI]
+    B --> C[Fine-tuned Qwen: классификация]
+    C --> D{Нужен поиск заказа?}
+    D -->|Да| E[PostgreSQL и проверка владельца]
+    D -->|Нет| F[Правила и ответ без поиска]
+    E --> G[Бизнес-правила]
+    G --> H[Qwen: второй запрос, выбор проверенного ответа]
+    F --> I[Сохранение обращения]
+    H --> I
+    I --> J[Ответ клиенту]
+    I --> K[Очередь оператора при эскалации]
+```
+Hugging Face хранит модель и датасет. При запуске PEFT подключает обученный LoRA-адаптер к Qwen. Датасет не загружается при каждом обращении: актуальные данные заказа поступают из PostgreSQL. Второй запрос к модели выполняется при наличии инструментального ответа; клиенту выдаётся проверенный вариант ответа или безопасный fallback. Такой подход ограничивает неподтверждённые факты, а не обеспечивает свободную генерацию без ограничений.
 
-Enter the actual trained adapter ID. Enter a personal read-only HF token only if access requires it. Press Enter to skip Telegram if just testing FastAPI. The script generates PostgreSQL and internal API secrets in a local .env file and never prints them.
+Основные таблицы: customers, orders, support_tickets, ticket_messages, tool_call_logs.
+6. Датасет и оценка качества
+В датасете восемь категорий: Delivery, Refund, Payment, Cancellation, Product Issue, Warranty, Account, Other. Обращения также размечены по приоритету, настроению, рекомендуемому действию, необходимости вызова инструмента, эскалации и эталонному ответу.
 
-Alternatively copy .env.example to .env, set the actual repository names, and fill the four secret fields with fresh random values. Use a URL-safe hexadecimal POSTGRES_PASSWORD. Never publish .env. If changing a persisted PostgreSQL password, update the existing role explicitly; generating new secrets over an existing database volume is not a migration.
+Чтобы отдельно загрузить сохранённые Train / Validation / Test для изучения (не требуется для inference):
+python3 -m pip install huggingface-hub python-dotenv
+python3 scripts/download_dataset.py
+Файлы сохраняются в data/huggingface/. Оригинальный датасет находится на Hugging Face; документация — [README.md](data/README.md).
+Сравнение базовой и дообученной модели
+Метрика	Base	Fine-tuned
+Category Accuracy	81,5%	99,0%
+Priority Accuracy	58,0%	64,5%
+Sentiment Accuracy	92,5%	87,5%
+JSON Schema Validity	0,0%	100,0%
+Recommended Action (exact match)	0,0%	25,5%
+Tool Required Accuracy	0,0%	98,5%
+Escalation Accuracy	44,0%	88,0%
+Response Quality	38,75%	61,25%
+Hallucination proxy — неподтверждённые утверждения	50,0%	25,0%
+Средняя задержка в исходном эксперименте	5,23 с	6,28 с
+Сравнение меток проведено на 200 одинаковых тестовых обращениях после извлечения JSON из ответов базовой модели. Строгая валидность JSON оценивалась отдельно. Качество ответов и доля неподтверждённых утверждений оценены AI-судьёй на 40 одинаковых обращениях (80 ответов); это не независимая человеческая оценка и не точный production Hallucination Rate. Основной тест не содержит положительных примеров эскалации, поэтому Escalation Recall не определён. Тестовые вариации относятся к восьми исходным сценариям. Задержка относится к сохранённым результатам Colab, не к CPU Docker.
 
-**C. Build and start**
+Полный отчёт и исходные предсказания находятся в results/. Пересчитать сохранённые метрики без повторного обучения:
+python3 scripts/evaluate_saved.py
+Проверить бизнес-логику и API без повторного обучения, с тестовым классификатором и изолированной SQLite:
+docker compose exec api python -m tests.test_demo_backend
+7. Потенциальный бизнес-эффект
+Пример расчёта: при 500 обращениях в день, предполагаемой доле автоматического решения 30% и экономии 4 минут на автоматизированное обращение:
+- 150 автоматизированных обращений в день;
+- 600 минут, или 10 часов, потенциально высвобожденного рабочего времени;
+- при условной стоимости работы $15/час — $150 в день до учёта затрат на инфраструктуру и контроль качества.
+Это расчётный сценарий, а не подтверждённая фактическая экономия. Для измерения реального эффекта необходимо провести пилот с операторами и оценить долю успешно решённых обращений, точность эскалации и время обработки.
+8. Структура проекта
+ecommerce-ai-support/
+├── app/
+│   ├── database/
+│   ├── routers/
+│   ├── services/
+│   ├── main.py
+│   ├── start_api.py
+│   ├── colab_bot.py
+│   └── telegram_bot.py
+├── data/
+├── notebooks/
+├── results/
+├── scripts/
+├── tests/
+├── Dockerfile
+├── compose.yaml
+├── .dockerignore
+├── .gitignore
+├── .env.example
+├── requirements.txt
+├── requirements-demo.txt
+└── README.md
+Интеграция через Colab была запущена автором. В Docker успешно собран образ приложения, запущен PostgreSQL и создана тестовая база. Полная загрузка модели и инференс в Docker на Mac автора не подтверждены: лимит памяти Docker составлял около 3,8 ГБ, тогда как модель на CPU в float32 требует около 6 ГБ только для весов, без учёта остальных ресурсов. Поэтому для защиты рекомендуется Colab. Проект является учебным прототипом, не 24/7 production deployment.
 
-    docker compose up --build -d
-    docker compose logs -f api
-
-The first run installs CPU PyTorch and dependencies, starts PostgreSQL, seeds 10 synthetic customers with 40 original orders plus a demo account with 7 additional orders, downloads the saved adapter and base model into the persistent Hugging Face cache volume, then starts FastAPI. Wait for the message that Qwen is loaded. Ctrl+C stops log viewing, not the containers.
-
-    docker compose ps
-
-Wait until API is healthy. Docker downloads model weights to the machine running Docker; it does not use Google's GPU. No weights are stored in GitHub. Ports are bound to loopback and PostgreSQL is not exposed to the host.
-
-**D. Test the actual model**
-
-Open [http://localhost:8080/docs](http://localhost:8080/docs). If you changed API_PORT in .env, use that port.
-
-POST /support/analyze — provide the X-API-Key from your local .env and the following JSON:
-
-    {
-      "customer_message": "Order 10005 says delivered, but I never received it.",
-      "order_id": "10005",
-      "telegram_user_id": 900000005
-    }
-
-This is a seeded synthetic identity, not a Telegram login. Expected: order recorded as Delivered, conflict with customer complaint, human escalation, and a customer-facing answer grounded in the database. The API also returns internal analysis for the operator.
-
-For a convenient command-line demo, use:
-
-    docker compose exec api python scripts/demo_requests.py
-
-Run all seven illustrative scenarios (takes longer on CPU):
-
-    docker compose exec api python scripts/demo_requests.py --all
-
-The script checks the actual model output; it does not print the API key. The examples use the original seed identities instead of the separately enrolled live Telegram demo user. The operator queue can contain these simulated cases, but they cannot be sent to real Telegram accounts.
-
-Optional backend integration test (fake LLM, isolated disposable SQLite database, no Telegram calls):
-
-    docker compose exec api python -m tests.test_demo_backend
-
-This tests the pipeline, not model accuracy. To recompute saved evaluation metrics without Docker or dependencies:
-
-    python3 scripts/evaluate_saved.py
-
-**E. Stop**
-
-    docker compose --profile telegram down
-
-This stops containers while preserving PostgreSQL and Hugging Face volumes. Do not remove volumes if you need to retain demo tickets. No connection to the student's old local PostgreSQL database is used.
-
-## 2. Optional: Telegram front end with Docker
-
-Create a dedicated personal test bot via @BotFather. Put its token in local .env (TELEGRAM_BOT_TOKEN). Never submit it to GitHub. If using the same token in Colab, stop that bot process first so two pollers do not compete.
-
-    docker compose --profile telegram up -d --build
-    docker compose logs -f telegram
-
-After the API is healthy, the bot will poll Telegram. Send:
-
-1. /start followed by DEMO_ENROLL_CODE from local .env (private chat).
-2. /orders to see your synthetic orders.
-3. Any customer question.
-
-| Message | Expected business case |
-|---|---|
-| Where is my order 20001? It hasn't arrived. | Delayed delivery, In Transit |
-| Order 20002 says delivered, but I never received it. | Delivered dispute, create operator ticket |
-| I want to cancel order 20003. | Processing, cancellation eligibility review |
-| Where is my refund for order 20004? | Cancelled, recorded refund Completed |
-| Please cancel order 20005. | Shipped, refer to operator |
-| I was charged twice for order 20006. | Payment dispute, escalation |
-| Where is my order? | Ask for order number, then send 20007 |
-| Where is order 10001? | Deny access to another customer's order |
-
-To act as the operator, send /staff followed by DEMO_OPERATOR_CODE, then /queue. Select an actual escalated ticket ID and send /reply TICKET_ID Your human response. The reply is delivered to the enrolled customer and recorded in PostgreSQL. For a single-account demo, operator commands are explicit; ordinary customer messages never show classification labels. A separate operator account receives escalation notifications. The model can itself recommend additional escalations.
-
-Do not publish screenshots with enrollment codes or secrets. This is a local academic demo, not a public production endpoint. Human review does not execute real refunds or cancellations; it checks eligibility and records escalation. The shop data are synthetic.
-
-## 3. Alternative: Google Colab (GPU, no Docker)
-
-If local Docker is too slow, use [notebooks/ecommerce_demo_colab.ipynb](notebooks/ecommerce_demo_colab.ipynb). Open the notebook in Google Colab, select a GPU runtime (subject to availability), and upload the GitHub Download ZIP when prompted. Set the actual trained adapter repo ID; use your own authorized Hugging Face read token if needed. A Telegram bot token is optional: without one, the notebook runs two real FastAPI demo requests. With a token, it runs the bot for interactive demonstration.
-
-The corrected Colab workflow loads the adapter once and uses the FastAPI ASGI TestClient inside the same process, avoiding the unreliable localhost server connection that occurred in the earlier Colab prototype. It still runs the real Qwen and PostgreSQL. Unlike the Docker run, this is an in-process demonstration rather than a publicly reachable HTTP service. It creates a temporary synthetic PostgreSQL copy within Colab and never modifies the student's Mac database. Stop the runtime when finished.
-
-## 4. Design
-
-    Customer -> Telegram Bot -> authenticated FastAPI
-             -> Fine-tuned Qwen (classification and tool decision)
-             -> authorized PostgreSQL order lookup when needed
-             -> business rules and escalation checks
-             -> Fine-tuned Qwen (second request, selects verified response)
-             -> support ticket / message / tool log -> customer or operator
-
-Hugging Face stores the adapter and training data. The inference process retrieves model weights from the Hub once (then uses the local cache); the training dataset is not queried at runtime. PostgreSQL stores current orders, customers, support tickets, messages and tool logs. The model's initial response draft is internal; the final reply is constrained to verified response candidates or a safe fallback to avoid ungrounded facts. This is not unconstrained free-form LLM generation. Access to orders is checked against the customer identity.
-
-## 5. Evaluation
-
-Dataset: 1,000 synthetic examples, 600 train / 200 validation / 200 test, grouped by underlying scenarios. The model was adapted with QLoRA in Google Colab. See [raw data and audit](results/) and [reproducible saved-output evaluation script](scripts/evaluate_saved.py). Exact hyperparameters and training logs should be supplied in the student's original training notebook, not inferred from examples.
-
-| Metric | Base | Fine-tuned |
-|---|---:|---:|
-| Category accuracy (JSON extracted) | 81.5% | **99.0%** |
-| Priority accuracy | 58.0% | **64.5%** |
-| Sentiment accuracy | **92.5%** | 87.5% |
-| Strict JSON schema validity | 0.0% | **100.0%** |
-| Tool selection accuracy | 0.0% | **98.5%** |
-| Escalation accuracy | 44.0% | **88.0%** |
-| Recommended action exact match | 0.0% | **25.5%** |
-| Response quality (AI rubric, 40 paired examples) | 38.75% | **61.25%** |
-| Unsupported-claim proxy (AI review, 40 paired examples) | 50.0% | **25.0%** |
-| Mean latency on saved evaluation | **5.23 s** | 6.28 s |
-
-The original strict evaluation gave the base model 0% on all fields because it wrapped JSON in Markdown. The field-level comparison above extracts JSON before comparing. The test set has no positive escalation cases; escalation recall is undefined. The sample includes only eight underlying test scenarios, and the response-quality/unsupported-claim audit is one AI review, not independent human annotation. These results are not end-to-end production performance or Docker latency.
-
-## 6. Business impact (illustrative, not measured)
-
-For a store with 500 tickets/day, if 30% can genuinely be completed without staff and each saves four minutes, this would save 600 operator-minutes (10 hours) per day. At an assumed $15/hour, the gross capacity value is $150/day, before infrastructure and quality review costs. This is a projected scenario, not a demonstrated savings claim; measure it on real end-to-end tickets before making business commitments.
-
-## 7. Repository contents and reproducibility
-
-- app/ — database models and seed data, APIs, Qwen inference, order tools, business rules, Telegram integration.
-- Dockerfile, compose.yaml, .env.example — isolated reproducible run configuration.
-- tests/ — deterministic backend checks with a fake classifier.
-- notebooks/ — corrected Colab inference notebook; include original training/evaluation notebooks from the student separately after removing secrets and clearing outputs.
-- data/README.md — training dataset description and Hugging Face reference.
-- results/ — 200 saved paired predictions, audited quality labels, report and recalculated comparison.
-- scripts/ — setup, real API demonstration, dataset download, and saved-results evaluation.
-
-The earlier student-confirmed Colab Telegram prototype used in-process FastAPI. The Docker package adds true HTTP networking and CPU inference. Docker/YAML/Python static validation was performed, but the final image build and live Docker inference still need to be executed on a machine with Docker, sufficient memory and Hub repository access. This package is not a 24/7 deployment.
-
-Official setup references: [Docker Compose startup order](https://docs.docker.com/compose/how-tos/startup-order/), [Docker Desktop licensing](https://docs.docker.com/subscription-billing/desktop-license/), [PyTorch CPU installation](https://docs.pytorch.org/get-started/previous-versions/), [Hugging Face repository access](https://huggingface.co/docs/hub/repositories-settings), and [GitHub first push](https://docs.github.com/en/migrations/importing-source-code/using-the-command-line-to-import-source-code/adding-locally-hosted-code-to-github).
+Не загружайте в Git файлы .env, личные токены, виртуальное окружение, кеш и веса модели. При передаче проекта преподавателю проверьте доступ к GitHub и Hugging Face.
